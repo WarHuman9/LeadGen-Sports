@@ -1,140 +1,1614 @@
-2026-06-28 15:23:41,056 - INFO - ✅ Extracted 100 records from Maps. Starting Playwright crawler...
-2026-06-28 15:23:41,970 - INFO -  [1/100] 🌐 [PLAYWRIGHT] Scraping: http://www.pureathletex.com
-2026-06-28 15:23:54,673 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/PureAthletex
-2026-06-28 15:23:56,653 - INFO -  [2/100] 🌐 [PLAYWRIGHT] Scraping: http://www.purehoopsacademy.com
-2026-06-28 15:24:00,790 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/purehoopsacademy
-2026-06-28 15:24:01,868 - INFO -  [3/100] 🌐 [PLAYWRIGHT] Scraping: http://haregoalkeeperacademy.com
-2026-06-28 15:24:04,090 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:24:06,106 - INFO -  [5/100] 🌐 [PLAYWRIGHT] Scraping: https://www.alphatennis.net
-2026-06-28 15:24:18,854 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:24:21,052 - INFO -  [6/100] 🚫 Skipping institutional domain: http://www.northparksports.com
-2026-06-28 15:24:21,053 - INFO -  [7/100] 🌐 [PLAYWRIGHT] Scraping: http://www.pureedgetraining.com
-2026-06-28 15:24:27,932 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/pureedgetraining
-2026-06-28 15:24:29,978 - INFO -  [9/100] 🌐 [PLAYWRIGHT] Scraping: http://www.allamericanbaseballacademy.com
-2026-06-28 15:24:36,939 - INFO -     ↳ 👤 [FACEBOOK]: http://www.facebook.com/AllAmericanBaseballAcademy
-2026-06-28 15:24:39,473 - INFO -  [10/100] 🌐 [PLAYWRIGHT] Scraping: https://horshamathletic.com
-2026-06-28 15:24:43,373 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/horshamathleticclub
-2026-06-28 15:24:44,616 - INFO -  [11/100] 🌐 [PLAYWRIGHT] Scraping: https://www.el1sports.com
-2026-06-28 15:24:58,940 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/EL1Sports
-2026-06-28 15:25:00,986 - INFO -  [13/100] 🌐 [PLAYWRIGHT] Scraping: http://horshamathletic.com
-2026-06-28 15:25:05,015 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/horshamathleticclub
-2026-06-28 15:25:05,032 - INFO - ⚙️ [SESSION RESET] Recycling browser to clear cache & rotate IPs...
-2026-06-28 15:25:16,751 - INFO -  [14/100] 🚫 Skipping institutional domain: https://www.philaymca.org
-2026-06-28 15:25:16,752 - INFO -  [15/100] 🌐 [PLAYWRIGHT] Scraping: https://www.424athletefactory.com
-2026-06-28 15:25:28,621 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/424AthleteFactory
-2026-06-28 15:25:30,602 - INFO -  [16/100] 🌐 [PLAYWRIGHT] Scraping: https://www.theartofgame.net
-2026-06-28 15:25:37,255 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/theartofgame
-2026-06-28 15:25:39,303 - INFO -  [17/100] 🌐 [PLAYWRIGHT] Scraping: http://www.rashidhassantenniscenter.com
-2026-06-28 15:25:46,884 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/AxiomThemes-505060569826537
-2026-06-28 15:25:48,064 - INFO -  [18/100] 🌐 [PLAYWRIGHT] Scraping: http://www.pisausa.com
-2026-06-28 15:25:52,187 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/pittsburghindoorsportsarena
-2026-06-28 15:25:53,778 - INFO -  [19/100] 🌐 [PLAYWRIGHT] Scraping: https://mtlebanon.org
-2026-06-28 15:25:57,279 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/mtlebanonmunicipality
-2026-06-28 15:25:58,492 - INFO -  [20/100] 🌐 [PLAYWRIGHT] Scraping: https://www.glencreektennisclub.com
-2026-06-28 15:26:04,798 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:26:06,898 - INFO -  [21/100] 🌐 [PLAYWRIGHT] Scraping: https://lilleshallsocceracademy.org
-2026-06-28 15:26:08,360 - INFO -     ↳ ❌ [ERROR] Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://lilleshallsocceracademy.org/
+2026-11-06 17:39:40,497 - WARNING - ⚠️ DNS flush failed (non-critical): Command '['ipconfig', '/flushdns']' returned non-zero exit status 1.
+2026-11-06 17:39:43,375 - INFO - [SESSION] Started compass/crawler-google-places run RTep9sHHAOQarrjIF, persisted before waiting.
+=======================================
++++ compass/crawler-google-places run logs, removed knowingly by me (author) as unimportant to diagnostic.
+=======================================
+2026-11-06 17:43:17,573 - INFO - 2026-11-06T12:13:16.287Z [33mACTOR: [39mThe Actor run was aborted by the user.
+2026-11-06 17:43:17,635 - WARNING - [SESSION] Maps run finished with status 'ABORTED' (not SUCCEEDED) -- proceeding with whatever partial dataset is available.
+2026-11-06 17:43:18,847 - INFO - [SESSION] Maps reconciliation: dataset has 80 place(s) not yet in `places` -- appending.
+2026-11-06 17:43:18,866 - INFO - ✅ Extracted 80 records from Maps. Starting Playwright social-link crawler...
+2026-11-06 17:43:18,868 - INFO - [SESSION] Step 2 has 80 pending place(s).
+2026-11-06 17:43:20,698 - INFO - ⚙️ [WORKER #1] Started (initial startup) — attempt 1/3.
+2026-11-06 17:43:20,703 - INFO -   [1/80] ⏩ Skipping 'Cambridge Football Academy' — no website.
+2026-11-06 17:43:20,716 - INFO -   [2/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cambridgemma.co.uk/
+2026-11-06 17:43:20,718 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='http://www.cambridgemma.co.uk/')
+2026-11-06 17:43:21,370 - INFO -     ↳ 🌐 [VISITING] http://www.cambridgemma.co.uk/ (profile=homepage)
+2026-11-06 17:43:21,684 ♥ heartbeat seq=44 monotonic=109861.0
+2026-11-06 17:43:26,699 ♥ heartbeat seq=45 monotonic=109866.1
+2026-11-06 17:43:31,699 ♥ heartbeat seq=46 monotonic=109871.1
+2026-11-06 17:43:36,700 ♥ heartbeat seq=47 monotonic=109876.1
+2026-11-06 17:43:41,704 ♥ heartbeat seq=48 monotonic=109881.1
+2026-11-06 17:43:44,336 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:43:44,337 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:43:45,071 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.73s (broke early)
+2026-11-06 17:43:46,586 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.71s (broke early)
+2026-11-06 17:43:46,709 ♥ heartbeat seq=49 monotonic=109886.1
+2026-11-06 17:43:47,227 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.89s
+2026-11-06 17:43:47,308 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=9.7s poll=12.2s adaptive=1.0s scroll=3.0s scan=0.0s
+2026-11-06 17:43:48,925 - INFO -     ⇄ [ENGINE RETURN] 28.2s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 17:43:48,927 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: none | No links found anywhere
+2026-11-06 17:43:50,878 - INFO -   [3/80] 🌐 [PLAYWRIGHT] Scraping: https://www.aminmartialarts.com/
+2026-11-06 17:43:50,880 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://www.aminmartialarts.com/')
+2026-11-06 17:43:51,056 - INFO -     ↳ 🌐 [VISITING] https://www.aminmartialarts.com/ (profile=homepage)
+2026-11-06 17:43:51,716 ♥ heartbeat seq=50 monotonic=109891.1
+2026-11-06 17:43:53,565 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:43:54,362 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.77s (broke early)
+2026-11-06 17:43:55,360 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 17:43:56,085 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.52s
+2026-11-06 17:43:56,109 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.5s poll=0.0s adaptive=0.0s scroll=2.5s scan=0.0s
+2026-11-06 17:43:56,126 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:43:56,127 - INFO -     ⇄ [ENGINE RETURN] 5.2s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:43:56,127 - INFO -     ↳ 📸 [INSTAGRAM]: aminmartialarts
+2026-11-06 17:43:56,127 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/p/Amin-Martial-Arts-61550072927035
+2026-11-06 17:43:56,717 ♥ heartbeat seq=51 monotonic=109896.1
+2026-11-06 17:43:58,250 - INFO -   [4/80] 🌐 [PLAYWRIGHT] Scraping: https://cambridgekaratedojo.com/
+2026-11-06 17:43:58,250 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://cambridgekaratedojo.com/')
+2026-11-06 17:43:58,373 - INFO -     ↳ 🌐 [VISITING] https://cambridgekaratedojo.com/ (profile=homepage)
+2026-11-06 17:43:59,247 - INFO -     ⇄ [ENGINE RETURN] 1.0s elapsed | status='HTTP 403' | ig=N fb=N | watchdog=no
+2026-11-06 17:43:59,248 - INFO -     ↳ ⏩ [NO LINKS] Not attempted - homepage failed to load
+2026-11-06 17:44:00,809 - INFO -   [5/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cheungswingchun.co.uk/
+2026-11-06 17:44:00,810 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='http://www.cheungswingchun.co.uk/')
+2026-11-06 17:44:00,927 - INFO -     ↳ 🌐 [VISITING] http://www.cheungswingchun.co.uk/ (profile=homepage)
+2026-11-06 17:44:01,731 ♥ heartbeat seq=52 monotonic=109901.1
+2026-11-06 17:44:04,165 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:44:04,746 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 17:44:06,061 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 17:44:06,672 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.51s
+2026-11-06 17:44:06,694 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=3.2s poll=0.0s adaptive=0.0s scroll=2.5s scan=0.0s
+2026-11-06 17:44:06,741 ♥ heartbeat seq=53 monotonic=109906.1
+2026-11-06 17:44:11,742 ♥ heartbeat seq=54 monotonic=109911.1
+2026-11-06 17:44:13,466 - INFO -     ↳ 🌐 [VISITING] https://cheungswingchun.co.uk/about-me/ (profile=fallback)
+2026-11-06 17:44:14,841 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:44:15,655 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.81s (broke early)
+2026-11-06 17:44:16,743 ♥ heartbeat seq=55 monotonic=109916.1
+2026-11-06 17:44:17,058 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.57s (broke early)
+2026-11-06 17:44:18,205 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 17:44:19,855 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 17:44:20,476 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.63s
+2026-11-06 17:44:20,501 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.4s poll=0.0s adaptive=0.0s scroll=5.6s scan=0.0s
+2026-11-06 17:44:20,627 - INFO -     ↳ 🌐 [VISITING] https://cheungswingchun.co.uk/contact/ (profile=fallback)
+2026-11-06 17:44:21,756 ♥ heartbeat seq=56 monotonic=109921.1
+2026-11-06 17:44:21,860 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:44:22,755 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.89s (broke early)
+2026-11-06 17:44:23,699 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.48s (broke early)
+2026-11-06 17:44:25,393 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.96s (broke early)
+2026-11-06 17:44:26,741 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.78s (broke early)
+2026-11-06 17:44:26,764 ♥ heartbeat seq=57 monotonic=109926.1
+2026-11-06 17:44:27,117 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.26s
+2026-11-06 17:44:27,148 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.2s poll=0.0s adaptive=0.0s scroll=5.3s scan=0.0s
+2026-11-06 17:44:27,168 - INFO -     ⇄ [ENGINE RETURN] 26.4s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 17:44:27,171 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Found at /sitemap.xml (55 URLs total, 2 matched section keywords) | urlset[0] https://cheungswingchun.co.uk/about-me/ [about] -> No Links | urlset[1] https://cheungswingchun.co.uk/contact/ [contact] -> No Links | Sitemap urlsets tested -- none yielded links | Section-text candidates: 1 (testing up to 5) | Section-text 'Contact' (https://cheungswingchun.co.uk/contact) -> Skipped (already visited) | No links found anywhere
+2026-11-06 17:44:28,939 - INFO -   [6/80] 🌐 [PLAYWRIGHT] Scraping: http://www.sport.cam.ac.uk/facilities/university-cambridge-sports-centre
+2026-11-06 17:44:28,940 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='http://www.sport.cam.ac.uk/facilities/university-cambridge-sports-centre')
+2026-11-06 17:44:29,065 - INFO -     ↳ 🌐 [VISITING] http://www.sport.cam.ac.uk/facilities/university-cambridge-sports-centre (profile=homepage)
+2026-11-06 17:44:31,038 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:44:31,687 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 17:44:31,764 ♥ heartbeat seq=58 monotonic=109931.1
+2026-11-06 17:44:32,725 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.46s (broke early)
+2026-11-06 17:44:34,103 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.91s (broke early)
+2026-11-06 17:44:35,586 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.94s (broke early)
+2026-11-06 17:44:36,236 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.20s
+2026-11-06 17:44:36,262 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.0s poll=0.0s adaptive=0.0s scroll=5.2s scan=0.0s
+2026-11-06 17:44:36,276 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:44:36,277 - INFO -     ⇄ [ENGINE RETURN] 7.3s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:44:36,277 - INFO -     ↳ 📸 [INSTAGRAM]: camunisport
+2026-11-06 17:44:36,277 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/CamUniSport
+2026-11-06 17:44:36,764 ♥ heartbeat seq=59 monotonic=109936.1
+2026-11-06 17:44:39,493 - INFO -   [7/80] 🌐 [PLAYWRIGHT] Scraping: https://maulcambs.co.uk/
+2026-11-06 17:44:39,494 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://maulcambs.co.uk/')
+2026-11-06 17:44:39,614 - INFO -     ↳ 🌐 [VISITING] https://maulcambs.co.uk/ (profile=homepage)
+2026-11-06 17:44:41,780 ♥ heartbeat seq=60 monotonic=109941.1
+2026-11-06 17:44:42,410 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:44:43,345 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.93s (broke early)
+2026-11-06 17:44:44,789 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.82s (broke early)
+2026-11-06 17:44:46,363 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 17:44:46,780 ♥ heartbeat seq=61 monotonic=109946.1
+2026-11-06 17:44:47,135 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.72s
+2026-11-06 17:44:47,149 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.8s poll=0.0s adaptive=0.0s scroll=4.7s scan=0.0s
+2026-11-06 17:44:47,170 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:44:47,171 - INFO -     ⇄ [ENGINE RETURN] 7.7s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:44:47,171 - INFO -     ↳ 📸 [INSTAGRAM]: martialeyes
+2026-11-06 17:44:47,171 - INFO -     ↳ 👤 [FACEBOOK]: https://facebook.com/MartialArtsUnitingLadies
+2026-11-06 17:44:50,019 - INFO -   [8/80] 🌐 [PLAYWRIGHT] Scraping: https://www.cufcfoundation.com/
+2026-11-06 17:44:50,020 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://www.cufcfoundation.com/')
+2026-11-06 17:44:50,136 - INFO -     ↳ 🌐 [VISITING] https://www.cufcfoundation.com/ (profile=homepage)
+2026-11-06 17:44:51,155 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:44:51,794 ♥ heartbeat seq=62 monotonic=109951.2
+2026-11-06 17:44:52,039 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.88s (broke early)
+2026-11-06 17:44:53,428 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.76s (broke early)
+2026-11-06 17:44:54,243 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.09s
+2026-11-06 17:44:54,282 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.0s poll=0.0s adaptive=0.0s scroll=3.1s scan=0.0s
+2026-11-06 17:44:54,307 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:44:54,307 - INFO -     ⇄ [ENGINE RETURN] 4.3s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:44:54,307 - INFO -     ↳ 📸 [INSTAGRAM]: cufcfoundation
+2026-11-06 17:44:54,308 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/CUFCFoundation
+2026-11-06 17:44:56,313 - INFO -   [9/80] 🌐 [PLAYWRIGHT] Scraping: https://www.cambridgeaikidojo.co.uk/
+2026-11-06 17:44:56,314 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://www.cambridgeaikidojo.co.uk/')
+2026-11-06 17:44:56,441 - INFO -     ↳ 🌐 [VISITING] https://www.cambridgeaikidojo.co.uk/ (profile=homepage)
+2026-11-06 17:44:56,796 ♥ heartbeat seq=63 monotonic=109956.2
+2026-11-06 17:45:01,796 ♥ heartbeat seq=64 monotonic=109961.2
+2026-11-06 17:45:06,797 ♥ heartbeat seq=65 monotonic=109966.2
+2026-11-06 17:45:11,326 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:45:11,326 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:45:11,811 ♥ heartbeat seq=66 monotonic=109971.2
+2026-11-06 17:45:12,191 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 17:45:13,665 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.67s (broke early)
+2026-11-06 17:45:14,367 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.04s
+2026-11-06 17:45:14,376 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.6s poll=12.3s adaptive=1.0s scroll=3.0s scan=0.0s
+2026-11-06 17:45:16,822 ♥ heartbeat seq=67 monotonic=109976.2
+2026-11-06 17:45:18,124 - INFO -     ⇄ [ENGINE RETURN] 21.8s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 17:45:18,124 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: none | No links found anywhere
+2026-11-06 17:45:21,374 - INFO -   [10/80] ⏩ Skipping 'Qigong class' — no website.
+2026-11-06 17:45:21,377 - INFO -   [11/80] 🌐 [PLAYWRIGHT] Scraping: http://cherryhintontsd.co.uk/
+2026-11-06 17:45:21,377 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='http://cherryhintontsd.co.uk/')
+2026-11-06 17:45:21,545 - INFO -     ↳ 🌐 [VISITING] http://cherryhintontsd.co.uk/ (profile=homepage)
+2026-11-06 17:45:21,836 ♥ heartbeat seq=68 monotonic=109981.2
+2026-11-06 17:45:26,852 ♥ heartbeat seq=69 monotonic=109986.2
+2026-11-06 17:45:31,851 ♥ heartbeat seq=70 monotonic=109991.2
+2026-11-06 17:45:36,849 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:45:36,852 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:45:36,870 ♥ heartbeat seq=71 monotonic=109996.2
+2026-11-06 17:45:37,793 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.94s (broke early)
+2026-11-06 17:45:38,974 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 17:45:39,611 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.76s
+2026-11-06 17:45:39,620 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.1s poll=12.2s adaptive=1.0s scroll=2.8s scan=0.0s
+2026-11-06 17:45:41,889 ♥ heartbeat seq=72 monotonic=110001.2
+2026-11-06 17:45:46,892 ♥ heartbeat seq=73 monotonic=110006.2
+2026-11-06 17:45:48,935 - INFO -     ⇄ [ENGINE RETURN] 27.6s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 17:45:48,935 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: none | No links found anywhere
+2026-11-06 17:45:50,691 - INFO -   [12/80] 🌐 [PLAYWRIGHT] Scraping: http://www.carisma.org.uk/
+2026-11-06 17:45:50,692 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='http://www.carisma.org.uk/')
+2026-11-06 17:45:50,876 - INFO -     ↳ 🌐 [VISITING] http://www.carisma.org.uk/ (profile=homepage)
+2026-11-06 17:45:51,907 ♥ heartbeat seq=74 monotonic=110011.3
+2026-11-06 17:45:56,920 ♥ heartbeat seq=75 monotonic=110016.3
+2026-11-06 17:46:01,925 ♥ heartbeat seq=76 monotonic=110021.3
+2026-11-06 17:46:05,915 - INFO -     ⇄ [ENGINE RETURN] 15.2s elapsed | status='Error: Page.goto: Timeout 15000ms exceeded.
 Call log:
-  - navigating to "https://lilleshallsocceracademy.org/", waiting until "domcontentloaded"
-
-2026-06-28 15:26:09,712 - INFO -  [22/100] 🌐 [PLAYWRIGHT] Scraping: http://www.alleghenyshotokan.com
-2026-06-28 15:26:17,325 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/AlleghenyShotokan
-2026-06-28 15:26:18,784 - INFO -  [25/100] 🌐 [PLAYWRIGHT] Scraping: http://d1wrestling.com
-2026-06-28 15:26:20,375 - INFO -     ↳ ⚠️ [HTTP 403] Server blocked request.
-2026-06-28 15:26:20,397 - INFO - ⚙️ [SESSION RESET] Recycling browser to clear cache & rotate IPs...
-2026-06-28 15:26:32,283 - INFO -  [26/100] 🌐 [PLAYWRIGHT] Scraping: http://www.pittsburghhardball.org
-2026-06-28 15:26:36,276 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/profile.php
-2026-06-28 15:26:38,026 - INFO -  [27/100] 🌐 [PLAYWRIGHT] Scraping: https://www.pavilioncricketfacility.com
-2026-06-28 15:26:43,100 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:26:44,824 - INFO -  [28/100] 🌐 [PLAYWRIGHT] Scraping: https://www.panthrofitness.com
-2026-06-28 15:26:51,467 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/PanthroFitness
-2026-06-28 15:26:53,249 - INFO -  [29/100] 🌐 [PLAYWRIGHT] Scraping: https://www.upmc.com
-2026-06-28 15:27:00,220 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/upmc
-2026-06-28 15:27:01,741 - INFO -  [30/100] 🌐 [PLAYWRIGHT] Scraping: http://getrankedbasketball.com
-2026-06-28 15:27:09,370 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:27:11,036 - INFO -  [31/100] 🌐 [PLAYWRIGHT] Scraping: https://pittsburghpanthers.com
-2026-06-28 15:27:17,287 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:27:18,993 - INFO -  [32/100] 🌐 [PLAYWRIGHT] Scraping: http://shoot360pittsburgh.com
-2026-06-28 15:27:19,919 - INFO -     ↳ ⚠️ [HTTP 403] Server blocked request.
-2026-06-28 15:27:21,798 - INFO -  [33/100] 🌐 [PLAYWRIGHT] Scraping: http://www.whiteoakaa.org
-2026-06-28 15:27:26,384 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:27:28,339 - INFO -  [34/100] 🌐 [PLAYWRIGHT] Scraping: http://pickleballlessonsbylaurel.com
-2026-06-28 15:27:33,661 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/Pickleball-Lessons-By-Laurel-1947530398889490
-2026-06-28 15:27:35,715 - INFO -  [35/100] 🌐 [PLAYWRIGHT] Scraping: https://fieldstripfitness.squarespace.com
-2026-06-28 15:27:37,994 - INFO -     ↳ ⚠️ [HTTP 404] Server blocked request.
-2026-06-28 15:27:38,012 - INFO - ⚙️ [SESSION RESET] Recycling browser to clear cache & rotate IPs...
-2026-06-28 15:27:47,717 - INFO -  [37/100] 🌐 [PLAYWRIGHT] Scraping: https://greentreesportsplex.com
-2026-06-28 15:27:54,079 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/greentreesportsplex
-2026-06-28 15:27:55,393 - INFO -  [38/100] 🌐 [PLAYWRIGHT] Scraping: http://www.questhockey.com
-2026-06-28 15:28:01,645 - INFO -     ↳ 👤 [FACEBOOK]: http://www.facebook.com/QuestHockey
-2026-06-28 15:28:03,643 - INFO -  [39/100] 🌐 [PLAYWRIGHT] Scraping: http://iotajiujitsu.com
-2026-06-28 15:28:09,651 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/people/Iota-Jiu-Jitsu/61587966652374
-2026-06-28 15:28:11,472 - INFO -  [40/100] 🌐 [PLAYWRIGHT] Scraping: http://www.clarkfitboxing.com
-2026-06-28 15:28:13,634 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:28:15,319 - INFO -  [41/100] 🌐 [PLAYWRIGHT] Scraping: http://www.tkapgh.com
-2026-06-28 15:28:18,891 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:28:20,286 - INFO -  [42/100] 🌐 [PLAYWRIGHT] Scraping: https://www.ufcgym.com
-2026-06-28 15:28:23,570 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/ufcgym
-2026-06-28 15:28:24,938 - INFO -  [44/100] 🌐 [PLAYWRIGHT] Scraping: http://sygolfacademy.com
-2026-06-28 15:28:25,502 - INFO -     ↳ ❌ [ERROR] Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sygolfacademy.com/
-Call log:
-  - navigating to "http://sygolfacademy.com/", waiting until "domcontentloaded"
-
-2026-06-28 15:28:27,636 - INFO -  [45/100] 🌐 [PLAYWRIGHT] Scraping: https://allstarsportsacademy.com
-2026-06-28 15:28:32,925 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/allstarbaseballacademy
-2026-06-28 15:28:35,357 - INFO -  [46/100] 🌐 [PLAYWRIGHT] Scraping: https://allstarsportsacademy.com
-2026-06-28 15:28:38,484 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/allstarbaseballacademy
-2026-06-28 15:28:39,855 - INFO -  [47/100] 🌐 [PLAYWRIGHT] Scraping: https://www.virtualfutbolacademy.com
-2026-06-28 15:28:41,791 - INFO -     ↳ ⚠️ [HTTP 404] Server blocked request.
-2026-06-28 15:28:41,813 - INFO - ⚙️ [SESSION RESET] Recycling browser to clear cache & rotate IPs...
-2026-06-28 15:28:49,325 - INFO -  [48/100] 🌐 [PLAYWRIGHT] Scraping: https://ptaguns.com
-2026-06-28 15:28:59,134 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/PhiladelphiaTrainingAcademy
-2026-06-28 15:29:01,357 - INFO -  [49/100] 🌐 [PLAYWRIGHT] Scraping: https://www.courtstar.org
-2026-06-28 15:29:07,790 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/courtstarbasketballacademy
-2026-06-28 15:29:10,180 - INFO -  [50/100] 🌐 [PLAYWRIGHT] Scraping: https://mainlinewrestling.com
-2026-06-28 15:29:13,391 - INFO -     ↳ 👤 [FACEBOOK]: https://facebook.com/mainlinewrestlingacademy
-2026-06-28 15:29:14,518 - INFO -  [52/100] 🌐 [PLAYWRIGHT] Scraping: http://www.ghosthand.org
-2026-06-28 15:29:22,866 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/BlackMountainSpiritSchoolOfChineseKungFu
-2026-06-28 15:29:25,066 - INFO -  [53/100] 🌐 [PLAYWRIGHT] Scraping: http://skydevelopmentpittsburgh.com
-2026-06-28 15:29:29,493 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:29:31,513 - INFO -  [54/100] 🌐 [PLAYWRIGHT] Scraping: https://goduquesne.com
-2026-06-28 15:29:36,193 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/people/Duquesne-Track-Field-And-XC/100054520206890
-2026-06-28 15:29:37,878 - INFO -  [55/100] 🌐 [PLAYWRIGHT] Scraping: http://holchealthandfitness.com
-2026-06-28 15:29:41,029 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/2455664101335639
-2026-06-28 15:29:43,582 - INFO -  [56/100] 🌐 [PLAYWRIGHT] Scraping: http://www.levelredboxing.com
-2026-06-28 15:29:50,959 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/levelredboxing
-2026-06-28 15:29:52,935 - INFO -  [57/100] 🌐 [PLAYWRIGHT] Scraping: https://shapetrain.com
-2026-06-28 15:29:58,106 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:30:00,314 - INFO -  [58/100] 🌐 [PLAYWRIGHT] Scraping: http://www.wrightsgym.com
-2026-06-28 15:30:06,814 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/wrightsgym
-2026-06-28 15:30:06,854 - INFO - ⚙️ [SESSION RESET] Recycling browser to clear cache & rotate IPs...
-2026-06-28 15:30:16,428 - INFO -  [59/100] 🌐 [PLAYWRIGHT] Scraping: https://www.ufcgym.com
-2026-06-28 15:30:20,371 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/ufcgym
-2026-06-28 15:30:21,673 - INFO -  [60/100] 🌐 [PLAYWRIGHT] Scraping: http://www.pittsburghmuaythai.com
-2026-06-28 15:30:22,106 - INFO -     ↳ ❌ [ERROR] Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.pittsburghmuaythai.com/
-Call log:
-  - navigating to "http://www.pittsburghmuaythai.com/", waiting until "domcontentloaded"
-
-2026-06-28 15:30:24,146 - INFO -  [61/100] 🌐 [PLAYWRIGHT] Scraping: https://stallworthboxingacademy.com
-2026-06-28 15:30:28,675 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:30:30,678 - INFO -  [62/100] 🌐 [PLAYWRIGHT] Scraping: https://www.wolfpackboxing.com
-2026-06-28 15:30:38,151 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/WolfpackBoxingClub
-2026-06-28 15:30:40,515 - INFO -  [63/100] 🌐 [PLAYWRIGHT] Scraping: https://www.freeformfitnesspgh.com
-2026-06-28 15:30:43,849 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:30:44,895 - INFO -  [64/100] 🌐 [PLAYWRIGHT] Scraping: https://punchpgh.com
-2026-06-28 15:30:50,104 - INFO -     ↳ 👤 [FACEBOOK]: https://facebook.com/punchpgh
-2026-06-28 15:30:51,800 - INFO -  [65/100] 🌐 [PLAYWRIGHT] Scraping: https://mayweather.fit
-2026-06-28 15:30:56,279 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/mayweatherboxingandfitness
-2026-06-28 15:30:57,405 - INFO -  [66/100] 🌐 [PLAYWRIGHT] Scraping: http://pghsportsplex.com
-2026-06-28 15:31:07,551 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/TGPSC195
-2026-06-28 15:31:09,511 - INFO -  [67/100] 🌐 [PLAYWRIGHT] Scraping: http://www.leaguelineup.com
-2026-06-28 15:31:13,665 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/leaguelineup
-2026-06-28 15:31:15,140 - INFO -  [68/100] 🌐 [PLAYWRIGHT] Scraping: http://www.phieldhouse.com
-2026-06-28 15:31:20,022 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/phieldhouse
-2026-06-28 15:31:20,051 - INFO - ⚙️ [SESSION RESET] Recycling browser to clear cache & rotate IPs...
-2026-06-28 15:31:28,965 - INFO -  [69/100] 🌐 [PLAYWRIGHT] Scraping: http://drexel.edu
-2026-06-28 15:31:44,098 - WARNING -     ↳ ⏱️ [TIMEOUT] Page took too long.
-2026-06-28 15:31:45,305 - INFO -  [70/100] 🌐 [PLAYWRIGHT] Scraping: http://www.elitesportsfactory.com
-2026-06-28 15:31:49,325 - INFO -     ↳ ⏩ [NO FB LINK] No valid Facebook anchor found.
-2026-06-28 15:31:50,409 - INFO -  [71/100] 🌐 [PLAYWRIGHT] Scraping: http://yeasports.net
-2026-06-28 15:31:51,446 - INFO -     ↳ ❌ [ERROR] Page.evaluate: Execution context was destroyed, most likely because of a navigation
+  - navigating to "http://www.carisma.org.uk/", waiting until "domcontentloaded"
+' | ig=N fb=N | watchdog=no
+2026-11-06 17:46:05,915 - INFO -     ↳ ⏩ [NO LINKS] Not attempted - homepage failed to load
+2026-11-06 17:46:06,926 ♥ heartbeat seq=77 monotonic=110026.3
+2026-11-06 17:46:09,307 - INFO - ⚙️ [SESSION RESET] Recycling browser (new UA/viewport) after 10 sites. Sleeping 21.4s...
+2026-11-06 17:46:11,926 ♥ heartbeat seq=78 monotonic=110031.3
+2026-11-06 17:46:16,942 ♥ heartbeat seq=79 monotonic=110036.3
+2026-11-06 17:46:21,942 ♥ heartbeat seq=80 monotonic=110041.3
+2026-11-06 17:46:26,942 ♥ heartbeat seq=81 monotonic=110046.3
+2026-11-06 17:46:31,760 - INFO - ⚙️ [WORKER #2] Started (scheduled session recycle) — attempt 1/3.
+2026-11-06 17:46:31,773 - INFO -   [13/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cucc.net/
+2026-11-06 17:46:31,789 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='http://www.cucc.net/')
+2026-11-06 17:46:31,997 ♥ heartbeat seq=82 monotonic=110051.4
+2026-11-06 17:46:32,017 - INFO -     ↳ 🌐 [VISITING] http://www.cucc.net/ (profile=homepage)
+2026-11-06 17:46:35,029 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:46:35,961 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.93s (broke early)
+2026-11-06 17:46:37,006 ♥ heartbeat seq=83 monotonic=110056.4
+2026-11-06 17:46:37,161 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.64s (broke early)
+2026-11-06 17:46:38,695 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.80s (broke early)
+2026-11-06 17:46:39,892 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.54s (broke early)
+2026-11-06 17:46:40,767 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.74s
+2026-11-06 17:46:40,787 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=3.0s poll=0.0s adaptive=0.0s scroll=5.7s scan=0.0s
+2026-11-06 17:46:40,804 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="menu" i] a[href] ig=True fb=False
+2026-11-06 17:46:40,805 - INFO -     ⇄ [ENGINE RETURN] 9.0s elapsed | status='HTTP 200' | ig=Y fb=N | watchdog=no
+2026-11-06 17:46:40,805 - INFO -     ↳ 📸 [INSTAGRAM]: bluescricket
+2026-11-06 17:46:42,007 ♥ heartbeat seq=84 monotonic=110061.4
+2026-11-06 17:46:43,077 - INFO -   [14/80] 🌐 [PLAYWRIGHT] Scraping: http://cujjc.soc.srcf.net/
+2026-11-06 17:46:43,078 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='http://cujjc.soc.srcf.net/')
+2026-11-06 17:46:43,199 - INFO -     ↳ 🌐 [VISITING] http://cujjc.soc.srcf.net/ (profile=homepage)
+2026-11-06 17:46:47,023 ♥ heartbeat seq=85 monotonic=110066.4
+2026-11-06 17:46:50,041 - INFO -     ⇄ [ENGINE RETURN] 7.0s elapsed | status='HTTP 500' | ig=N fb=N | watchdog=no
+2026-11-06 17:46:50,041 - INFO -     ↳ ⏩ [NO LINKS] Not attempted - homepage failed to load
+2026-11-06 17:46:51,787 - INFO -   [15/80] ⏩ Skipping 'Kixstar Dragon Taekwondo Cambridge' — no website.
+2026-11-06 17:46:51,791 - INFO -   [16/80] 🌐 [PLAYWRIGHT] Scraping: https://www.tiskakarate-cambridge.co.uk/
+2026-11-06 17:46:51,792 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='https://www.tiskakarate-cambridge.co.uk/')
+2026-11-06 17:46:51,913 - INFO -     ↳ 🌐 [VISITING] https://www.tiskakarate-cambridge.co.uk/ (profile=homepage)
+2026-11-06 17:46:52,038 ♥ heartbeat seq=86 monotonic=110071.4
+2026-11-06 17:46:57,046 ♥ heartbeat seq=87 monotonic=110076.4
+2026-11-06 17:47:02,046 ♥ heartbeat seq=88 monotonic=110081.4
+2026-11-06 17:47:07,056 ♥ heartbeat seq=89 monotonic=110086.4
+2026-11-06 17:47:07,147 - INFO - ⚙️ Cleaning up browser processes...
+2026-11-06 17:47:07,536 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:47:07,537 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+====================================
++++Program was halted by the user by Pressing Ctrl + C .
+====================================
+2026-11-06 17:52:53,712 - WARNING - ⚠️ DNS flush failed (non-critical): Command '['ipconfig', '/flushdns']' returned non-zero exit status 1.
+♻️  Resuming session: ..\sessions\active\session_20261106_173941.db 
+2026-11-06 17:52:53,799 - INFO - Step 1: Extracting sports academies from Google Maps...
+2026-11-06 17:52:53,804 - INFO - [SESSION] Step 1 already complete for this session -- loading from `places`, no Apify call.
+2026-11-06 17:52:53,824 - INFO - ✅ Extracted 80 records from Maps. Starting Playwright social-link crawler...
+2026-11-06 17:52:53,825 - INFO - [SESSION] Step 2 has 65 pending place(s).
+2026-11-06 17:52:54,867 - INFO - ⚙️ [WORKER #1] Started (initial startup) — attempt 1/3.
+2026-11-06 17:52:54,886 - INFO -   [16/80] 🌐 [PLAYWRIGHT] Scraping: https://www.tiskakarate-cambridge.co.uk/
+2026-11-06 17:52:54,887 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://www.tiskakarate-cambridge.co.uk/')
+2026-11-06 17:52:55,249 - INFO -     ↳ 🌐 [VISITING] https://www.tiskakarate-cambridge.co.uk/ (profile=homepage)
+2026-11-06 17:52:58,737 ♥ heartbeat seq=1 monotonic=110438.1
+2026-11-06 17:53:03,749 ♥ heartbeat seq=2 monotonic=110443.1
+2026-11-06 17:53:08,764 ♥ heartbeat seq=3 monotonic=110448.1
+2026-11-06 17:53:10,407 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:53:10,407 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:53:11,128 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 17:53:12,321 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.69s (broke early)
+2026-11-06 17:53:13,766 ♥ heartbeat seq=4 monotonic=110453.1
+2026-11-06 17:53:13,877 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.77s (broke early)
+2026-11-06 17:53:14,597 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.19s
+2026-11-06 17:53:14,611 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.9s poll=12.3s adaptive=1.0s scroll=4.2s scan=0.0s
+2026-11-06 17:53:18,780 ♥ heartbeat seq=5 monotonic=110458.1
+2026-11-06 17:53:20,524 - INFO -     ↳ 🌐 [VISITING] https://www.tiskakarate-cambridge.co.uk/about/ (profile=fallback)
+2026-11-06 17:53:23,783 ♥ heartbeat seq=6 monotonic=110463.1
+2026-11-06 17:53:27,411 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:53:27,412 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:53:28,347 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.93s (broke early)
+2026-11-06 17:53:28,797 ♥ heartbeat seq=7 monotonic=110468.2
+2026-11-06 17:53:29,368 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.59s (broke early)
+2026-11-06 17:53:31,020 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.80s (broke early)
+2026-11-06 17:53:31,862 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.45s
+2026-11-06 17:53:31,888 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.8s poll=4.1s adaptive=1.0s scroll=4.5s scan=0.0s
+2026-11-06 17:53:32,018 - INFO -     ↳ 🌐 [VISITING] https://www.tiskakarate-cambridge.co.uk/tiska-shotokan-karate-school (profile=fallback)
+2026-11-06 17:53:33,811 ♥ heartbeat seq=8 monotonic=110473.2
+2026-11-06 17:53:38,814 ♥ heartbeat seq=9 monotonic=110478.2
+2026-11-06 17:53:39,464 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:53:39,466 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:53:40,220 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.75s (broke early)
+2026-11-06 17:53:41,588 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 17:53:41,973 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.51s
+2026-11-06 17:53:41,985 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=2.4s poll=4.1s adaptive=1.0s scroll=2.5s scan=0.0s
+2026-11-06 17:53:42,107 - INFO -     ↳ 🌐 [VISITING] https://www.tiskakarate-cambridge.co.uk/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE1OCIsInRvZ2dsZSI6ZmFsc2V9 (profile=fallback)
+2026-11-06 17:53:43,815 ♥ heartbeat seq=10 monotonic=110483.2
+2026-11-06 17:53:48,650 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:53:48,651 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:53:48,823 ♥ heartbeat seq=11 monotonic=110488.2
+2026-11-06 17:53:49,533 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.88s (broke early)
+2026-11-06 17:53:51,094 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.82s (broke early)
+2026-11-06 17:53:52,676 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.71s (broke early)
+2026-11-06 17:53:53,518 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.87s
+2026-11-06 17:53:53,572 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.5s poll=4.1s adaptive=1.0s scroll=4.9s scan=0.0s
+2026-11-06 17:53:53,789 - INFO -     ↳ 🌐 [VISITING] https://www.tiskakarate-cambridge.co.uk/about/#tab3 (profile=fallback)
+2026-11-06 17:53:53,826 ♥ heartbeat seq=12 monotonic=110493.2
+2026-11-06 17:53:58,842 ♥ heartbeat seq=13 monotonic=110498.2
+2026-11-06 17:54:00,609 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:54:00,610 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:54:01,290 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.68s (broke early)
+2026-11-06 17:54:02,553 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.61s (broke early)
+2026-11-06 17:54:03,856 ♥ heartbeat seq=14 monotonic=110503.2
+2026-11-06 17:54:04,266 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 17:54:04,976 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.37s
+2026-11-06 17:54:05,005 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.7s poll=4.1s adaptive=1.0s scroll=4.4s scan=0.0s
+2026-11-06 17:54:05,039 - INFO -     ⇄ [ENGINE RETURN] 70.1s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 17:54:05,089 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Found at /sitemap.xml (11 URLs total, 1 matched section keywords) | urlset[0] https://www.tiskakarate-cambridge.co.uk/about/ [about] -> No Links | Sitemap urlsets tested -- none yielded links | Section-text candidates: 4 (testing up to 5) | Section-text 'Home' (https://www.tiskakarate-cambridge.co.uk/tiska-shotokan-karate-school) -> No Links | Section-text 'About' (https://www.tiskakarate-cambridge.co.uk/about) -> Skipped (already visited) | Section-text 'Contact' (https://www.tiskakarate-cambridge.co.uk/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE1OCIsInRvZ2dsZSI6ZmFsc2V9) -> No Links | Section-text 'About the chief instructor' (https://www.tiskakarate-cambridge.co.uk/about/#tab3) -> No Links | No links found anywhere
+2026-11-06 17:54:08,142 - INFO -   [17/80] 🌐 [PLAYWRIGHT] Scraping: https://arumchankorea.co.uk/
+2026-11-06 17:54:08,148 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://arumchankorea.co.uk/')
+2026-11-06 17:54:08,426 - INFO -     ↳ 🌐 [VISITING] https://arumchankorea.co.uk/ (profile=homepage)
+2026-11-06 17:54:08,862 ♥ heartbeat seq=15 monotonic=110508.2
+2026-11-06 17:54:10,926 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:54:11,837 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.91s (broke early)
+2026-11-06 17:54:13,092 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.89s (broke early)
+2026-11-06 17:54:13,456 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.53s
+2026-11-06 17:54:13,482 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.5s poll=0.0s adaptive=0.0s scroll=2.5s scan=0.0s
+2026-11-06 17:54:13,492 - INFO -     ↳ ✅ [DIRECT HIT] region=header a[href] ig=True fb=True
+2026-11-06 17:54:13,499 - INFO -     ⇄ [ENGINE RETURN] 5.3s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:54:13,499 - INFO -     ↳ 📸 [INSTAGRAM]: arumchankoreataekwondo
+2026-11-06 17:54:13,500 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/Arumchankoreatkd
+2026-11-06 17:54:13,871 ♥ heartbeat seq=16 monotonic=110513.2
+2026-11-06 17:54:16,585 - INFO -   [18/80] 🌐 [PLAYWRIGHT] Scraping: http://www.mikestennis.com/
+2026-11-06 17:54:16,586 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='http://www.mikestennis.com/')
+2026-11-06 17:54:16,734 - INFO -     ↳ 🌐 [VISITING] http://www.mikestennis.com/ (profile=homepage)
+2026-11-06 17:54:18,879 ♥ heartbeat seq=17 monotonic=110518.2
+2026-11-06 17:54:19,653 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:54:20,414 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.76s (broke early)
+2026-11-06 17:54:21,740 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.97s (broke early)
+2026-11-06 17:54:22,927 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.78s (broke early)
+2026-11-06 17:54:23,370 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.72s
+2026-11-06 17:54:23,383 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.9s poll=0.0s adaptive=0.0s scroll=3.7s scan=0.0s
+2026-11-06 17:54:23,404 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=False fb=True
+2026-11-06 17:54:23,406 - INFO -     ⇄ [ENGINE RETURN] 6.8s elapsed | status='HTTP 200' | ig=N fb=Y | watchdog=no
+2026-11-06 17:54:23,406 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/MikesTennisAcademy
+2026-11-06 17:54:23,885 ♥ heartbeat seq=18 monotonic=110523.2
+2026-11-06 17:54:26,044 - INFO -   [19/80] 🌐 [PLAYWRIGHT] Scraping: http://www.bujinkan-cambridge.com/
+2026-11-06 17:54:26,051 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='http://www.bujinkan-cambridge.com/')
+2026-11-06 17:54:26,224 - INFO -     ↳ 🌐 [VISITING] http://www.bujinkan-cambridge.com/ (profile=homepage)
+2026-11-06 17:54:28,888 ♥ heartbeat seq=19 monotonic=110528.2
+2026-11-06 17:54:29,101 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:54:29,919 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.82s (broke early)
+2026-11-06 17:54:31,135 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 17:54:32,592 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.88s (broke early)
+2026-11-06 17:54:33,157 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.06s
+2026-11-06 17:54:33,180 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.9s poll=0.0s adaptive=0.0s scroll=4.1s scan=0.0s
+2026-11-06 17:54:33,196 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="social" i] a[href] ig=True fb=True
+2026-11-06 17:54:33,198 - INFO -     ⇄ [ENGINE RETURN] 7.1s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:54:33,198 - INFO -     ↳ 📸 [INSTAGRAM]: bujinkancambridge
+2026-11-06 17:54:33,199 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/BujinkanCambridge
+2026-11-06 17:54:33,894 ♥ heartbeat seq=20 monotonic=110533.3
+2026-11-06 17:54:35,264 - INFO -   [20/80] ⏩ Skipping 'Practice nets' — no website.
+2026-11-06 17:54:35,267 - INFO -   [21/80] ⏩ Skipping 'Pay & Play' — no website.
+2026-11-06 17:54:35,272 - INFO -   [22/80] 🌐 [PLAYWRIGHT] Scraping: https://www.judo.soc.ucam.org/
+2026-11-06 17:54:35,273 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://www.judo.soc.ucam.org/')
+2026-11-06 17:54:35,403 - INFO -     ↳ 🌐 [VISITING] https://www.judo.soc.ucam.org/ (profile=homepage)
+2026-11-06 17:54:38,910 ♥ heartbeat seq=21 monotonic=110538.3
+2026-11-06 17:54:42,664 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:54:43,178 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.50s (broke early)
+2026-11-06 17:54:43,910 ♥ heartbeat seq=22 monotonic=110543.3
+2026-11-06 17:54:44,557 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.89s (broke early)
+2026-11-06 17:54:45,808 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.56s (broke early)
+2026-11-06 17:54:47,121 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.62s (broke early)
+2026-11-06 17:54:47,488 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.82s
+2026-11-06 17:54:47,505 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=7.2s poll=0.1s adaptive=0.0s scroll=4.8s scan=0.0s
+2026-11-06 17:54:47,520 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:54:47,521 - INFO -     ⇄ [ENGINE RETURN] 12.2s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:54:47,521 - INFO -     ↳ 📸 [INSTAGRAM]: cambridge_judo
+2026-11-06 17:54:47,521 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/CUJC.judo
+2026-11-06 17:54:48,911 ♥ heartbeat seq=23 monotonic=110548.3
+2026-11-06 17:54:50,179 - INFO -   [23/80] 🌐 [PLAYWRIGHT] Scraping: https://www.taekwondotigers.co.uk/
+2026-11-06 17:54:50,180 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://www.taekwondotigers.co.uk/')
+2026-11-06 17:54:50,310 - INFO -     ↳ 🌐 [VISITING] https://www.taekwondotigers.co.uk/ (profile=homepage)
+2026-11-06 17:54:53,911 ♥ heartbeat seq=24 monotonic=110553.3
+2026-11-06 17:54:58,927 ♥ heartbeat seq=25 monotonic=110558.3
+2026-11-06 17:55:03,944 ♥ heartbeat seq=26 monotonic=110563.3
+2026-11-06 17:55:05,489 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:55:05,489 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:55:06,417 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.93s (broke early)
+2026-11-06 17:55:07,665 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 17:55:08,954 ♥ heartbeat seq=27 monotonic=110568.3
+2026-11-06 17:55:09,252 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.81s (broke early)
+2026-11-06 17:55:09,917 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.43s
+2026-11-06 17:55:09,928 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.9s poll=12.2s adaptive=1.0s scroll=4.4s scan=0.0s
+2026-11-06 17:55:13,956 ♥ heartbeat seq=28 monotonic=110573.3
+2026-11-06 17:55:15,078 - INFO -     ↳ 🌐 [VISITING] https://taekwondotigers.co.uk/contact/ (profile=fallback)
+2026-11-06 17:55:18,959 ♥ heartbeat seq=29 monotonic=110578.3
+2026-11-06 17:55:20,675 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:55:20,676 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:55:21,533 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 17:55:22,728 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 17:55:23,988 ♥ heartbeat seq=30 monotonic=110583.3
+2026-11-06 17:55:24,479 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.95s (broke early)
+2026-11-06 17:55:25,805 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.61s (broke early)
+2026-11-06 17:55:26,392 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.72s
+2026-11-06 17:55:26,407 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.5s poll=4.1s adaptive=1.0s scroll=5.7s scan=0.0s
+2026-11-06 17:55:26,529 - INFO -     ↳ 🌐 [VISITING] https://taekwondotigers.co.uk (profile=fallback)
+2026-11-06 17:55:28,988 ♥ heartbeat seq=31 monotonic=110588.3
+2026-11-06 17:55:32,172 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:55:32,173 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:55:32,885 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.71s (broke early)
+2026-11-06 17:55:33,991 ♥ heartbeat seq=32 monotonic=110593.3
+2026-11-06 17:55:34,416 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.82s (broke early)
+2026-11-06 17:55:35,726 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.73s (broke early)
+2026-11-06 17:55:36,074 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.90s
+2026-11-06 17:55:36,090 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.6s poll=4.1s adaptive=1.0s scroll=3.9s scan=0.0s
+2026-11-06 17:55:36,106 - INFO -     ⇄ [ENGINE RETURN] 45.9s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 17:55:36,106 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Found at /sitemap.xml (53 URLs total, 1 matched section keywords) | urlset[0] https://taekwondotigers.co.uk/contact/ [contact] -> No Links | Sitemap urlsets tested -- none yielded links | Section-text candidates: 2 (testing up to 5) | Section-text 'Home' (https://taekwondotigers.co.uk) -> No Links | Section-text 'Contact' (https://taekwondotigers.co.uk/contact) -> Skipped (already visited) | No links found anywhere
+2026-11-06 17:55:38,236 - INFO -   [24/80] 🌐 [PLAYWRIGHT] Scraping: https://www.lovetennisacademy.com/
+2026-11-06 17:55:38,237 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://www.lovetennisacademy.com/')
+2026-11-06 17:55:38,378 - INFO -     ↳ 🌐 [VISITING] https://www.lovetennisacademy.com/ (profile=homepage)
+2026-11-06 17:55:39,007 ♥ heartbeat seq=33 monotonic=110598.4
+2026-11-06 17:55:44,019 ♥ heartbeat seq=34 monotonic=110603.4
+2026-11-06 17:55:49,019 ♥ heartbeat seq=35 monotonic=110608.4
+2026-11-06 17:55:53,209 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:55:53,216 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:55:53,934 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 17:55:54,023 ♥ heartbeat seq=36 monotonic=110613.4
+2026-11-06 17:55:55,307 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.49s (broke early)
+2026-11-06 17:55:56,119 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.90s
+2026-11-06 17:55:56,155 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.6s poll=12.2s adaptive=1.0s scroll=2.9s scan=0.0s
+2026-11-06 17:55:57,071 - INFO -     ↳ 🌐 [VISITING] https://www.lovetennisacademy.com/contact (profile=fallback)
+2026-11-06 17:55:59,039 ♥ heartbeat seq=37 monotonic=110618.4
+2026-11-06 17:56:02,801 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:56:02,802 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:56:03,768 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.97s (broke early)
+2026-11-06 17:56:04,051 ♥ heartbeat seq=38 monotonic=110623.4
+2026-11-06 17:56:05,290 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 17:56:06,127 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.51s (broke early)
+2026-11-06 17:56:07,259 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.55s (broke early)
+2026-11-06 17:56:08,089 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.29s
+2026-11-06 17:56:08,127 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.6s poll=4.1s adaptive=1.0s scroll=5.3s scan=0.0s
+2026-11-06 17:56:08,248 - INFO -     ↳ 🌐 [VISITING] https://www.lovetennisacademy.com/about-team-at-love-tennis-academy-cambridge (profile=fallback)
+2026-11-06 17:56:09,060 ♥ heartbeat seq=39 monotonic=110628.4
+2026-11-06 17:56:14,070 ♥ heartbeat seq=40 monotonic=110633.4
+2026-11-06 17:56:14,108 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:56:14,109 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:56:14,911 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.80s (broke early)
+2026-11-06 17:56:16,486 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.75s (broke early)
+2026-11-06 17:56:17,697 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.50s (broke early)
+2026-11-06 17:56:19,070 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 17:56:19,071 ♥ heartbeat seq=41 monotonic=110638.4
+2026-11-06 17:56:19,967 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.86s
+2026-11-06 17:56:20,041 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.8s poll=4.1s adaptive=1.0s scroll=5.9s scan=0.1s
+2026-11-06 17:56:20,168 - INFO -     ↳ 🌐 [VISITING] https://www.lovetennisacademy.com/home (profile=fallback)
+2026-11-06 17:56:24,071 ♥ heartbeat seq=42 monotonic=110643.4
+2026-11-06 17:56:26,342 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:56:26,342 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:56:27,092 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.75s (broke early)
+2026-11-06 17:56:28,740 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.92s (broke early)
+2026-11-06 17:56:29,082 ♥ heartbeat seq=43 monotonic=110648.4
+2026-11-06 17:56:30,216 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.89s (broke early)
+2026-11-06 17:56:31,112 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.77s
+2026-11-06 17:56:31,144 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.1s poll=4.1s adaptive=1.0s scroll=4.8s scan=0.0s
+2026-11-06 17:56:31,163 - INFO -     ⇄ [ENGINE RETURN] 52.9s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 17:56:31,207 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Found at /sitemap.xml (21 URLs total, 3 matched section keywords) | urlset[0] https://www.lovetennisacademy.com/contact [contact] -> No Links | urlset[1] https://www.lovetennisacademy.com/about-team-at-love-tennis-academy-cambridge [about] -> No Links | urlset[2] https://www.lovetennisacademy.com/home [home] -> No Links | Sitemap urlsets tested -- none yielded links | Section-text candidates: 2 (testing up to 5) | Section-text 'Our Team' (https://www.lovetennisacademy.com/about-team-at-love-tennis-academy-cambridge) -> Skipped (already visited) | Section-text 'Contact' (https://www.lovetennisacademy.com/contact) -> Skipped (already visited) | No links found anywhere
+2026-11-06 17:56:34,083 ♥ heartbeat seq=44 monotonic=110653.4
+2026-11-06 17:56:34,326 - INFO -   [25/80] 🌐 [PLAYWRIGHT] Scraping: http://www.capoeiracambridge.co.uk/
+2026-11-06 17:56:34,327 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='http://www.capoeiracambridge.co.uk/')
+2026-11-06 17:56:34,501 - INFO -     ↳ 🌐 [VISITING] http://www.capoeiracambridge.co.uk/ (profile=homepage)
+2026-11-06 17:56:36,622 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:56:37,679 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 1.06s (broke early)
+2026-11-06 17:56:39,087 ♥ heartbeat seq=45 monotonic=110658.4
+2026-11-06 17:56:39,163 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 17:56:40,368 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.73s (broke early)
+2026-11-06 17:56:41,494 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.81s (broke early)
+2026-11-06 17:56:41,928 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.31s
+2026-11-06 17:56:41,940 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.1s poll=0.0s adaptive=0.0s scroll=5.3s scan=0.0s
+2026-11-06 17:56:41,952 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="footer" i] a[href] ig=True fb=True
+2026-11-06 17:56:41,953 - INFO -     ⇄ [ENGINE RETURN] 7.6s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:56:41,953 - INFO -     ↳ 📸 [INSTAGRAM]: gruponegacacapoeira_uk
+2026-11-06 17:56:41,953 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/Grupo-Negaca-Capoeira-Cambridge-575596415943952
+2026-11-06 17:56:44,101 ♥ heartbeat seq=46 monotonic=110663.5
+2026-11-06 17:56:44,142 - INFO -   [26/80] 🌐 [PLAYWRIGHT] Scraping: https://www.albionboxingacademy.co.uk/
+2026-11-06 17:56:44,143 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://www.albionboxingacademy.co.uk/')
+2026-11-06 17:56:44,253 - INFO -     ↳ 🌐 [VISITING] https://www.albionboxingacademy.co.uk/ (profile=homepage)
+2026-11-06 17:56:47,034 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:56:47,767 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.73s (broke early)
+2026-11-06 17:56:48,897 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 17:56:49,115 ♥ heartbeat seq=47 monotonic=110668.5
+2026-11-06 17:56:50,034 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.55s (broke early)
+2026-11-06 17:56:50,640 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.61s
+2026-11-06 17:56:50,653 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.8s poll=0.0s adaptive=0.0s scroll=3.6s scan=0.0s
+2026-11-06 17:56:50,667 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="menu" i] a[href] ig=True fb=True
+2026-11-06 17:56:50,668 - INFO -     ⇄ [ENGINE RETURN] 6.5s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:56:50,668 - INFO -     ↳ 📸 [INSTAGRAM]: albion_boxing_academy
+2026-11-06 17:56:50,668 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/pages/category/Sports-Club/Albion-Boxing-Academy-443080206186014
+2026-11-06 17:56:52,799 - INFO -   [27/80] 🌐 [PLAYWRIGHT] Scraping: https://squaredcircleboxingclub.clubforce.com/
+2026-11-06 17:56:52,800 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#1, website='https://squaredcircleboxingclub.clubforce.com/')
+2026-11-06 17:56:52,911 - INFO -     ↳ 🌐 [VISITING] https://squaredcircleboxingclub.clubforce.com/ (profile=homepage)
+2026-11-06 17:56:54,119 ♥ heartbeat seq=48 monotonic=110673.5
+2026-11-06 17:56:56,305 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:56:57,741 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 1.40s (broke early)
+2026-11-06 17:56:59,133 ♥ heartbeat seq=49 monotonic=110678.5
+2026-11-06 17:56:59,292 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 1.08s (broke early)
+2026-11-06 17:57:00,144 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.84s
+2026-11-06 17:57:00,160 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=3.4s poll=0.0s adaptive=0.0s scroll=3.8s scan=0.0s
+2026-11-06 17:57:00,183 - INFO -     ↳ ✅ [DIRECT HIT] region=nav a[href] ig=True fb=True
+2026-11-06 17:57:00,184 - INFO -     ⇄ [ENGINE RETURN] 7.4s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:57:00,184 - INFO -     ↳ 📸 [INSTAGRAM]: squared_circle_boxing_academy
+2026-11-06 17:57:00,184 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/squaredcircleba
+2026-11-06 17:57:03,587 - INFO - ⚙️ [SESSION RESET] Recycling browser (new UA/viewport) after 10 sites. Sleeping 22.3s...
+2026-11-06 17:57:04,134 ♥ heartbeat seq=50 monotonic=110683.5
+2026-11-06 17:57:09,136 ♥ heartbeat seq=51 monotonic=110688.5
+2026-11-06 17:57:14,152 ♥ heartbeat seq=52 monotonic=110693.5
+2026-11-06 17:57:19,159 ♥ heartbeat seq=53 monotonic=110698.5
+2026-11-06 17:57:24,159 ♥ heartbeat seq=54 monotonic=110703.5
+2026-11-06 17:57:26,928 - INFO - ⚙️ [WORKER #2] Started (scheduled session recycle) — attempt 1/3.
+2026-11-06 17:57:26,948 - INFO -   [28/80] 🌐 [PLAYWRIGHT] Scraping: https://www.muaythaiboxingcambridge.co.uk/
+2026-11-06 17:57:26,948 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='https://www.muaythaiboxingcambridge.co.uk/')
+2026-11-06 17:57:27,183 - INFO -     ↳ 🌐 [VISITING] https://www.muaythaiboxingcambridge.co.uk/ (profile=homepage)
+2026-11-06 17:57:29,167 ♥ heartbeat seq=55 monotonic=110708.5
+2026-11-06 17:57:34,167 ♥ heartbeat seq=56 monotonic=110713.5
+2026-11-06 17:57:34,535 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:57:35,120 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 17:57:36,422 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.82s (broke early)
+2026-11-06 17:57:37,622 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 17:57:38,579 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.64s (broke early)
+2026-11-06 17:57:39,167 ♥ heartbeat seq=57 monotonic=110718.5
+2026-11-06 17:57:39,251 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.72s
+2026-11-06 17:57:39,266 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=7.3s poll=0.0s adaptive=0.0s scroll=4.7s scan=0.0s
+2026-11-06 17:57:39,288 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:57:39,289 - INFO -     ⇄ [ENGINE RETURN] 12.3s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:57:39,289 - INFO -     ↳ 📸 [INSTAGRAM]: muay_thai_boxing_cambridge
+2026-11-06 17:57:39,289 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/prayachangmuaythaiboxing
+2026-11-06 17:57:42,724 - INFO -   [29/80] 🌐 [PLAYWRIGHT] Scraping: http://cutkd.soc.srcf.net/
+2026-11-06 17:57:42,725 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='http://cutkd.soc.srcf.net/')
+2026-11-06 17:57:42,846 - INFO -     ↳ 🌐 [VISITING] http://cutkd.soc.srcf.net/ (profile=homepage)
+2026-11-06 17:57:44,148 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:57:44,232 ♥ heartbeat seq=58 monotonic=110723.6
+2026-11-06 17:57:45,325 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 1.17s (broke early)
+2026-11-06 17:57:46,787 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.60s (broke early)
+2026-11-06 17:57:48,219 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.74s (broke early)
+2026-11-06 17:57:49,247 ♥ heartbeat seq=59 monotonic=110728.6
+2026-11-06 17:57:49,369 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 17:57:49,817 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.67s
+2026-11-06 17:57:49,841 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.2s poll=0.1s adaptive=0.0s scroll=5.7s scan=0.0s
+2026-11-06 17:57:49,887 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:57:49,897 - INFO -     ⇄ [ENGINE RETURN] 7.2s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:57:49,897 - INFO -     ↳ 📸 [INSTAGRAM]: cambridge_university_taekwondo
+2026-11-06 17:57:49,898 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/CambridgeUniversityTaekwondo
+2026-11-06 17:57:52,158 - INFO -   [30/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cai.cam.ac.uk/undergraduate/sport
+2026-11-06 17:57:52,159 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='http://www.cai.cam.ac.uk/undergraduate/sport')
+2026-11-06 17:57:52,297 - INFO -     ↳ 🌐 [VISITING] http://www.cai.cam.ac.uk/undergraduate/sport (profile=homepage)
+2026-11-06 17:57:54,263 ♥ heartbeat seq=60 monotonic=110733.6
+2026-11-06 17:57:55,013 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:57:55,801 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 17:57:56,994 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.70s (broke early)
+2026-11-06 17:57:57,935 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.46s (broke early)
+2026-11-06 17:57:59,263 ♥ heartbeat seq=61 monotonic=110738.6
+2026-11-06 17:57:59,398 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 17:57:59,759 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.75s
+2026-11-06 17:57:59,825 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.7s poll=0.0s adaptive=0.0s scroll=4.7s scan=0.1s
+2026-11-06 17:57:59,843 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:57:59,844 - INFO -     ⇄ [ENGINE RETURN] 7.7s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:57:59,844 - INFO -     ↳ 📸 [INSTAGRAM]: caiuscollege
+2026-11-06 17:57:59,844 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/gonvilleandcaius
+2026-11-06 17:58:03,098 - INFO -   [31/80] 🌐 [PLAYWRIGHT] Scraping: http://www.bujinkan-cambridge.com/
+2026-11-06 17:58:03,099 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='http://www.bujinkan-cambridge.com/')
+2026-11-06 17:58:03,213 - INFO -     ↳ 🌐 [VISITING] http://www.bujinkan-cambridge.com/ (profile=homepage)
+2026-11-06 17:58:04,275 ♥ heartbeat seq=62 monotonic=110743.6
+2026-11-06 17:58:05,068 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:58:06,011 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.94s (broke early)
+2026-11-06 17:58:07,596 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.81s (broke early)
+2026-11-06 17:58:08,471 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.40s
+2026-11-06 17:58:08,495 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.8s poll=0.1s adaptive=0.0s scroll=3.4s scan=0.0s
+2026-11-06 17:58:08,518 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="social" i] a[href] ig=True fb=True
+2026-11-06 17:58:08,520 - INFO -     ⇄ [ENGINE RETURN] 5.4s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:58:08,521 - INFO -     ↳ 📸 [INSTAGRAM]: bujinkancambridge
+2026-11-06 17:58:08,521 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/BujinkanCambridge
+2026-11-06 17:58:09,282 ♥ heartbeat seq=63 monotonic=110748.6
+2026-11-06 17:58:11,503 - INFO -   [32/80] 🌐 [PLAYWRIGHT] Scraping: http://www.gpcmma.com/
+2026-11-06 17:58:11,504 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='http://www.gpcmma.com/')
+2026-11-06 17:58:11,682 - INFO -     ↳ 🌐 [VISITING] http://www.gpcmma.com/ (profile=homepage)
+2026-11-06 17:58:12,810 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:58:13,743 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.91s (broke early)
+2026-11-06 17:58:14,297 ♥ heartbeat seq=64 monotonic=110753.7
+2026-11-06 17:58:15,102 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.68s (broke early)
+2026-11-06 17:58:16,601 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.63s (broke early)
+2026-11-06 17:58:17,643 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.69s (broke early)
+2026-11-06 17:58:18,239 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.43s
+2026-11-06 17:58:18,290 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.1s poll=0.0s adaptive=0.0s scroll=5.5s scan=0.0s
+2026-11-06 17:58:18,317 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=False fb=True
+2026-11-06 17:58:18,319 - INFO -     ⇄ [ENGINE RETURN] 6.8s elapsed | status='HTTP 200' | ig=N fb=Y | watchdog=no
+2026-11-06 17:58:18,321 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/gpcmma
+2026-11-06 17:58:19,298 ♥ heartbeat seq=65 monotonic=110758.7
+2026-11-06 17:58:19,954 - INFO -   [33/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cambridge-gojuryu.co.uk/
+2026-11-06 17:58:19,955 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='http://www.cambridge-gojuryu.co.uk/')
+2026-11-06 17:58:20,074 - INFO -     ↳ 🌐 [VISITING] http://www.cambridge-gojuryu.co.uk/ (profile=homepage)
+2026-11-06 17:58:21,595 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:58:22,438 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 17:58:23,838 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.67s (broke early)
+2026-11-06 17:58:24,298 ♥ heartbeat seq=66 monotonic=110763.7
+2026-11-06 17:58:25,287 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.56s (broke early)
+2026-11-06 17:58:26,249 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.63s (broke early)
+2026-11-06 17:58:26,706 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.11s
+2026-11-06 17:58:26,719 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.5s poll=0.0s adaptive=0.0s scroll=5.1s scan=0.0s
+2026-11-06 17:58:26,727 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="social" i] a[href] ig=False fb=True
+2026-11-06 17:58:26,729 - INFO -     ⇄ [ENGINE RETURN] 6.8s elapsed | status='HTTP 200' | ig=N fb=Y | watchdog=no
+2026-11-06 17:58:26,730 - INFO -     ↳ 👤 [FACEBOOK]: https://facebook.com/pages/Cambridge-Goju-Ryu/154516397944758
+2026-11-06 17:58:29,314 ♥ heartbeat seq=67 monotonic=110768.7
+2026-11-06 17:58:29,738 - INFO -   [34/80] ⏩ Skipping 'Cambridge United Training Ground' — no website.
+2026-11-06 17:58:29,742 - INFO -   [35/80] 🌐 [PLAYWRIGHT] Scraping: https://cambridge-mma.gymdesk.com/
+2026-11-06 17:58:29,743 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='https://cambridge-mma.gymdesk.com/')
+2026-11-06 17:58:29,862 - INFO -     ↳ 🌐 [VISITING] https://cambridge-mma.gymdesk.com/ (profile=homepage)
+2026-11-06 17:58:30,489 - INFO -     ⇄ [ENGINE RETURN] 0.7s elapsed | status='HTTP 403' | ig=N fb=N | watchdog=no
+2026-11-06 17:58:30,491 - INFO -     ↳ ⏩ [NO LINKS] Not attempted - homepage failed to load
+2026-11-06 17:58:32,493 - INFO -   [36/80] 🌐 [PLAYWRIGHT] Scraping: https://clubspark.lta.org.uk/cambridgetennisacademy
+2026-11-06 17:58:32,495 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='https://clubspark.lta.org.uk/cambridgetennisacademy')
+2026-11-06 17:58:32,611 - INFO -     ↳ 🌐 [VISITING] https://clubspark.lta.org.uk/cambridgetennisacademy (profile=homepage)
+2026-11-06 17:58:34,320 ♥ heartbeat seq=68 monotonic=110773.7
+2026-11-06 17:58:34,493 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:58:35,096 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.60s (broke early)
+2026-11-06 17:58:36,410 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 17:58:36,849 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.36s
+2026-11-06 17:58:36,871 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.9s poll=0.0s adaptive=0.0s scroll=2.4s scan=0.0s
+2026-11-06 17:58:36,885 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 17:58:36,885 - INFO -     ⇄ [ENGINE RETURN] 4.4s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:58:36,885 - INFO -     ↳ 📸 [INSTAGRAM]: cambridgetennis
+2026-11-06 17:58:36,885 - INFO -     ↳ 👤 [FACEBOOK]: http://facebook.com/cambridgetennisacademy
+2026-11-06 17:58:38,813 - INFO -   [37/80] 🌐 [PLAYWRIGHT] Scraping: https://www.escapologybjj.com/
+2026-11-06 17:58:38,814 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='https://www.escapologybjj.com/')
+2026-11-06 17:58:38,937 - INFO -     ↳ 🌐 [VISITING] https://www.escapologybjj.com/ (profile=homepage)
+2026-11-06 17:58:39,329 ♥ heartbeat seq=69 monotonic=110778.7
+2026-11-06 17:58:44,341 ♥ heartbeat seq=70 monotonic=110783.7
+2026-11-06 17:58:49,342 ♥ heartbeat seq=71 monotonic=110788.7
+2026-11-06 17:58:54,342 ♥ heartbeat seq=72 monotonic=110793.7
+2026-11-06 17:58:54,815 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:58:54,816 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:58:55,536 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 17:58:56,659 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.70s (broke early)
+2026-11-06 17:58:57,857 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 17:58:59,219 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.85s (broke early)
+2026-11-06 17:58:59,344 ♥ heartbeat seq=73 monotonic=110798.7
+2026-11-06 17:58:59,834 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.02s
+2026-11-06 17:58:59,847 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.7s poll=12.2s adaptive=1.0s scroll=5.0s scan=0.0s
+2026-11-06 17:59:03,791 - INFO -     ↳ 🌐 [VISITING] https://escapologybjj.com/contact-us (profile=fallback)
+2026-11-06 17:59:04,350 ♥ heartbeat seq=74 monotonic=110803.7
+2026-11-06 17:59:09,361 ♥ heartbeat seq=75 monotonic=110808.7
+2026-11-06 17:59:10,010 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:59:10,011 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:59:10,816 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.80s (broke early)
+2026-11-06 17:59:11,946 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 17:59:12,803 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.79s
+2026-11-06 17:59:12,818 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.1s poll=4.1s adaptive=1.0s scroll=2.8s scan=0.0s
+2026-11-06 17:59:12,942 - INFO -     ↳ 🌐 [VISITING] http://www.escapologybjj.com (profile=fallback)
+2026-11-06 17:59:14,431 ♥ heartbeat seq=76 monotonic=110813.8
+2026-11-06 17:59:19,437 ♥ heartbeat seq=77 monotonic=110818.8
+2026-11-06 17:59:19,917 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:59:19,920 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:59:20,741 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.82s (broke early)
+2026-11-06 17:59:21,937 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.89s (broke early)
+2026-11-06 17:59:23,145 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 17:59:24,453 ♥ heartbeat seq=78 monotonic=110823.8
+2026-11-06 17:59:24,446 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.68s (broke early)
+2026-11-06 17:59:25,090 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.17s
+2026-11-06 17:59:25,115 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.7s poll=4.3s adaptive=1.0s scroll=5.2s scan=0.0s
+2026-11-06 17:59:25,320 - INFO -     ↳ 🌐 [VISITING] https://escapologybjj.com/about (profile=fallback)
+2026-11-06 17:59:29,470 ♥ heartbeat seq=79 monotonic=110828.8
+2026-11-06 17:59:32,280 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 17:59:32,289 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:59:32,960 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.67s (broke early)
+2026-11-06 17:59:34,480 ♥ heartbeat seq=80 monotonic=110833.8
+2026-11-06 17:59:34,490 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.78s (broke early)
+2026-11-06 17:59:35,634 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.54s (broke early)
+2026-11-06 17:59:36,972 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.63s (broke early)
+2026-11-06 17:59:37,309 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.02s
+2026-11-06 17:59:37,399 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.4s poll=4.5s adaptive=1.0s scroll=5.1s scan=0.0s
+2026-11-06 17:59:37,780 - INFO -     ↳ 🌐 [VISITING] https://escapologybjj.com/tom-barlow (profile=fallback)
+2026-11-06 17:59:39,369 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:59:39,501 ♥ heartbeat seq=81 monotonic=110838.9
+2026-11-06 17:59:40,282 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.88s (broke early)
+2026-11-06 17:59:41,945 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.81s (broke early)
+2026-11-06 17:59:43,778 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.94s (broke early)
+2026-11-06 17:59:44,280 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.91s
+2026-11-06 17:59:44,331 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.5s poll=0.1s adaptive=0.0s scroll=4.9s scan=0.0s
+2026-11-06 17:59:44,377 - INFO -     ↳ ✅ [SECTION-TEXT HIT] https://escapologybjj.com/tom-barlow
+2026-11-06 17:59:44,391 - INFO -     ⇄ [ENGINE RETURN] 65.6s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 17:59:44,392 - INFO -     ↳ 📸 [INSTAGRAM]: themightybarlow
+2026-11-06 17:59:44,392 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/tomasabarlow
+2026-11-06 17:59:44,516 ♥ heartbeat seq=82 monotonic=110843.9
+2026-11-06 17:59:47,034 - INFO -   [38/80] 🌐 [PLAYWRIGHT] Scraping: https://www.cambridgefightcentre.co.uk/
+2026-11-06 17:59:47,103 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#2, website='https://www.cambridgefightcentre.co.uk/')
+2026-11-06 17:59:47,437 - INFO -     ↳ 🌐 [VISITING] https://www.cambridgefightcentre.co.uk/ (profile=homepage)
+2026-11-06 17:59:49,533 ♥ heartbeat seq=83 monotonic=110848.9
+2026-11-06 17:59:50,148 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 17:59:50,805 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.63s (broke early)
+2026-11-06 17:59:52,429 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.91s (broke early)
+2026-11-06 17:59:53,862 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.73s (broke early)
+2026-11-06 17:59:54,549 ♥ heartbeat seq=84 monotonic=110853.9
+2026-11-06 17:59:55,277 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.71s (broke early)
+2026-11-06 17:59:56,021 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.87s
+2026-11-06 17:59:56,059 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.7s poll=0.0s adaptive=0.0s scroll=5.9s scan=0.0s
+2026-11-06 17:59:56,099 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="menu" i] a[href] ig=False fb=True
+2026-11-06 17:59:56,108 - INFO -     ⇄ [ENGINE RETURN] 9.0s elapsed | status='HTTP 200' | ig=N fb=Y | watchdog=no
+2026-11-06 17:59:56,108 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/people/Cambridge-Fight-Centre/61552023207757
+2026-11-06 17:59:57,768 - INFO - ⚙️ [SESSION RESET] Recycling browser (new UA/viewport) after 10 sites. Sleeping 21.0s...
+2026-11-06 17:59:59,555 ♥ heartbeat seq=85 monotonic=110858.9
+2026-11-06 18:00:04,583 ♥ heartbeat seq=86 monotonic=110863.9
+2026-11-06 18:00:07,861 - INFO -     ↳ 🔪 Force-killed leaked process PID 8232 (node.exe)
+2026-11-06 18:00:07,911 - INFO -     ↳ 🔪 Force-killed leaked process PID 980 (chrome-headless-shell.exe)
+2026-11-06 18:00:07,976 - INFO -     ↳ 🔪 Force-killed leaked process PID 1356 (chrome-headless-shell.exe)
+2026-11-06 18:00:08,085 - INFO -     ↳ 🔪 Force-killed leaked process PID 9152 (chrome-headless-shell.exe)
+2026-11-06 18:00:09,597 ♥ heartbeat seq=87 monotonic=110869.0
+2026-11-06 18:00:14,878 ♥ heartbeat seq=88 monotonic=110874.2
+2026-11-06 18:00:19,895 ♥ heartbeat seq=89 monotonic=110879.3
+2026-11-06 18:00:24,906 ♥ heartbeat seq=90 monotonic=110884.3
+2026-11-06 18:00:29,918 ♥ heartbeat seq=91 monotonic=110889.3
+2026-11-06 18:00:34,919 ♥ heartbeat seq=92 monotonic=110894.3
+2026-11-06 18:00:35,493 - INFO - ⚙️ [WORKER #3] Started (scheduled session recycle) — attempt 1/3.
+2026-11-06 18:00:35,504 - INFO -   [39/80] 🌐 [PLAYWRIGHT] Scraping: https://www.queenedithfc.com/
+2026-11-06 18:00:35,524 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='https://www.queenedithfc.com/')
+2026-11-06 18:00:36,580 - INFO -     ↳ 🌐 [VISITING] https://www.queenedithfc.com/ (profile=homepage)
+2026-11-06 18:00:38,121 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:00:39,128 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.94s (broke early)
+2026-11-06 18:00:39,922 ♥ heartbeat seq=93 monotonic=110899.3
+2026-11-06 18:00:40,649 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 18:00:41,846 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 18:00:43,035 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.69s (broke early)
+2026-11-06 18:00:43,742 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.62s
+2026-11-06 18:00:43,848 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.5s poll=0.0s adaptive=0.0s scroll=5.7s scan=0.0s
+2026-11-06 18:00:44,037 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:00:44,047 - INFO -     ⇄ [ENGINE RETURN] 8.5s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:00:44,047 - INFO -     ↳ 📸 [INSTAGRAM]: queenedithfc
+2026-11-06 18:00:44,047 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/people/Queen-Edith-FC/100092990095839
+2026-11-06 18:00:44,937 ♥ heartbeat seq=94 monotonic=110904.3
+2026-11-06 18:00:47,051 - INFO -   [40/80] 🌐 [PLAYWRIGHT] Scraping: https://www.cambridgenomadshockeyclub.co.uk/
+2026-11-06 18:00:47,069 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='https://www.cambridgenomadshockeyclub.co.uk/')
+2026-11-06 18:00:47,450 - INFO -     ↳ 🌐 [VISITING] https://www.cambridgenomadshockeyclub.co.uk/ (profile=homepage)
+2026-11-06 18:00:49,950 ♥ heartbeat seq=95 monotonic=110909.3
+2026-11-06 18:00:50,471 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:00:51,270 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 18:00:52,904 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.94s (broke early)
+2026-11-06 18:00:53,582 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.11s
+2026-11-06 18:00:53,754 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.9s poll=0.1s adaptive=0.0s scroll=3.1s scan=0.2s
+2026-11-06 18:00:54,186 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:00:54,365 - INFO -     ⇄ [ENGINE RETURN] 7.3s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:00:54,414 - INFO -     ↳ 📸 [INSTAGRAM]: cambridge_nomads
+2026-11-06 18:00:54,464 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/NomadsHockeyClub
+2026-11-06 18:00:54,964 ♥ heartbeat seq=96 monotonic=110914.3
+2026-11-06 18:00:56,676 - INFO -   [41/80] 🌐 [PLAYWRIGHT] Scraping: https://pakua-cambridge.co.uk/
+2026-11-06 18:00:56,712 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='https://pakua-cambridge.co.uk/')
+2026-11-06 18:00:57,228 - INFO -     ↳ 🌐 [VISITING] https://pakua-cambridge.co.uk/ (profile=homepage)
+2026-11-06 18:00:59,849 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:00:59,972 ♥ heartbeat seq=97 monotonic=110919.3
+2026-11-06 18:01:00,779 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 18:01:02,433 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.80s (broke early)
+2026-11-06 18:01:03,212 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.36s
+2026-11-06 18:01:03,434 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.6s poll=0.0s adaptive=0.0s scroll=3.4s scan=0.2s
+2026-11-06 18:01:03,549 - INFO -     ↳ ✅ [DIRECT HIT] region=[role="navigation"] a[href] ig=True fb=True
+2026-11-06 18:01:03,568 - INFO -     ⇄ [ENGINE RETURN] 6.8s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:01:03,568 - INFO -     ↳ 📸 [INSTAGRAM]: pakua.international
+2026-11-06 18:01:03,569 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/pakua.international
+2026-11-06 18:01:04,980 ♥ heartbeat seq=98 monotonic=110924.3
+2026-11-06 18:01:05,434 - INFO -   [42/80] 🌐 [PLAYWRIGHT] Scraping: http://cambridgemma.co.uk/
+2026-11-06 18:01:05,501 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='http://cambridgemma.co.uk/')
+2026-11-06 18:01:05,851 - INFO -     ↳ 🌐 [VISITING] http://cambridgemma.co.uk/ (profile=homepage)
+2026-11-06 18:01:09,982 ♥ heartbeat seq=99 monotonic=110929.3
+2026-11-06 18:01:15,003 ♥ heartbeat seq=100 monotonic=110934.4
+2026-11-06 18:01:20,014 ♥ heartbeat seq=101 monotonic=110939.4
+2026-11-06 18:01:21,983 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.1s -- anchor count still growing
+2026-11-06 18:01:21,987 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:01:22,918 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.93s (broke early)
+2026-11-06 18:01:24,289 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.76s (broke early)
+2026-11-06 18:01:25,025 ♥ heartbeat seq=102 monotonic=110944.4
+2026-11-06 18:01:25,094 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.11s
+2026-11-06 18:01:25,110 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.6s poll=12.4s adaptive=1.1s scroll=3.1s scan=0.0s
+2026-11-06 18:01:26,967 - INFO -     ⇄ [ENGINE RETURN] 21.4s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:01:26,971 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: none | No links found anywhere
+2026-11-06 18:01:29,607 - INFO -   [43/80] 🌐 [PLAYWRIGHT] Scraping: http://cambridgeltc.com/
+2026-11-06 18:01:29,626 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='http://cambridgeltc.com/')
+2026-11-06 18:01:29,936 - INFO -     ↳ 🌐 [VISITING] http://cambridgeltc.com/ (profile=homepage)
+2026-11-06 18:01:30,025 ♥ heartbeat seq=103 monotonic=110949.4
+2026-11-06 18:01:35,040 ♥ heartbeat seq=104 monotonic=110954.4
+2026-11-06 18:01:35,230 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:01:36,084 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.85s (broke early)
+2026-11-06 18:01:37,191 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.74s (broke early)
+2026-11-06 18:01:38,245 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.60s (broke early)
+2026-11-06 18:01:39,095 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.86s
+2026-11-06 18:01:39,115 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=5.3s poll=0.0s adaptive=0.0s scroll=3.9s scan=0.0s
+2026-11-06 18:01:39,138 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:01:39,140 - INFO -     ⇄ [ENGINE RETURN] 9.5s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:01:39,140 - INFO -     ↳ 📸 [INSTAGRAM]: cambridgeltc
+2026-11-06 18:01:39,141 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/people/Cambridge-Lawn-Tennis-Club/100068745557041
+2026-11-06 18:01:40,051 ♥ heartbeat seq=105 monotonic=110959.4
+2026-11-06 18:01:41,121 - INFO -   [44/80] 🌐 [PLAYWRIGHT] Scraping: http://cambridgemma.co.uk/
+2026-11-06 18:01:41,121 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='http://cambridgemma.co.uk/')
+2026-11-06 18:01:41,327 - INFO -     ↳ 🌐 [VISITING] http://cambridgemma.co.uk/ (profile=homepage)
+2026-11-06 18:01:45,060 ♥ heartbeat seq=106 monotonic=110964.4
+2026-11-06 18:01:50,074 ♥ heartbeat seq=107 monotonic=110969.4
+2026-11-06 18:01:55,084 ♥ heartbeat seq=108 monotonic=110974.4
+2026-11-06 18:01:55,657 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:01:55,657 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:01:56,501 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:01:57,376 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.53s (broke early)
+2026-11-06 18:01:58,039 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.38s
+2026-11-06 18:01:58,048 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.1s poll=12.2s adaptive=1.0s scroll=2.4s scan=0.0s
+2026-11-06 18:02:00,087 ♥ heartbeat seq=109 monotonic=110979.4
+2026-11-06 18:02:00,092 - INFO -     ⇄ [ENGINE RETURN] 19.0s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:02:00,094 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: none | No links found anywhere
+2026-11-06 18:02:03,062 - INFO -   [45/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cityofcambridgecc.co.uk/
+2026-11-06 18:02:03,063 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='http://www.cityofcambridgecc.co.uk/')
+2026-11-06 18:02:03,209 - INFO -     ↳ 🌐 [VISITING] http://www.cityofcambridgecc.co.uk/ (profile=homepage)
+2026-11-06 18:02:05,090 ♥ heartbeat seq=110 monotonic=110984.4
+2026-11-06 18:02:06,199 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:02:06,988 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 18:02:08,542 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.66s (broke early)
+2026-11-06 18:02:09,364 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.50s (broke early)
+2026-11-06 18:02:10,091 ♥ heartbeat seq=111 monotonic=110989.4
+2026-11-06 18:02:10,838 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 18:02:11,694 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.50s
+2026-11-06 18:02:11,712 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=3.0s poll=0.0s adaptive=0.0s scroll=5.5s scan=0.0s
+2026-11-06 18:02:11,730 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="footer" i] a[href] ig=False fb=True
+2026-11-06 18:02:11,730 - INFO -     ⇄ [ENGINE RETURN] 8.7s elapsed | status='HTTP 200' | ig=N fb=Y | watchdog=no
+2026-11-06 18:02:11,730 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/The-City-of-Cambridge-Cricket-Club-375474529584423
+2026-11-06 18:02:13,479 - INFO -   [46/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cukc.org/
+2026-11-06 18:02:13,480 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='http://www.cukc.org/')
+2026-11-06 18:02:13,629 - INFO -     ↳ 🌐 [VISITING] http://www.cukc.org/ (profile=homepage)
+2026-11-06 18:02:15,099 ♥ heartbeat seq=112 monotonic=110994.5
+2026-11-06 18:02:15,261 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:02:15,921 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.66s (broke early)
+2026-11-06 18:02:17,188 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.59s (broke early)
+2026-11-06 18:02:18,493 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:02:20,113 ♥ heartbeat seq=113 monotonic=110999.5
+2026-11-06 18:02:20,290 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.91s (broke early)
+2026-11-06 18:02:20,753 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.49s
+2026-11-06 18:02:20,815 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.5s poll=0.2s adaptive=0.0s scroll=5.5s scan=0.1s
+2026-11-06 18:02:20,836 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:02:20,837 - INFO -     ⇄ [ENGINE RETURN] 7.4s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:02:20,838 - INFO -     ↳ 📸 [INSTAGRAM]: camunikarate
+2026-11-06 18:02:20,838 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/groups/2202091582
+2026-11-06 18:02:23,444 - INFO -   [47/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cama.org.uk/
+2026-11-06 18:02:23,444 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='http://www.cama.org.uk/')
+2026-11-06 18:02:23,598 - INFO -     ↳ 🌐 [VISITING] http://www.cama.org.uk/ (profile=homepage)
+2026-11-06 18:02:25,122 ♥ heartbeat seq=114 monotonic=111004.5
+2026-11-06 18:02:30,127 ♥ heartbeat seq=115 monotonic=111009.5
+2026-11-06 18:02:35,131 ♥ heartbeat seq=116 monotonic=111014.5
+2026-11-06 18:02:40,136 ♥ heartbeat seq=117 monotonic=111019.5
+2026-11-06 18:02:40,518 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:02:40,519 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:02:41,122 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.60s (broke early)
+2026-11-06 18:02:42,268 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.78s (broke early)
+2026-11-06 18:02:42,687 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.17s
+2026-11-06 18:02:42,715 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=3.7s poll=12.2s adaptive=1.0s scroll=2.2s scan=0.0s
+2026-11-06 18:02:45,146 ♥ heartbeat seq=118 monotonic=111024.5
+2026-11-06 18:02:46,110 - INFO -     ↳ 🌐 [VISITING] http://www.cama.org.uk/CAMA_2022/category/about-us (profile=fallback)
+2026-11-06 18:02:50,153 ♥ heartbeat seq=119 monotonic=111029.5
+2026-11-06 18:02:55,164 ♥ heartbeat seq=120 monotonic=111034.5
+2026-11-06 18:02:55,441 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:02:55,441 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:02:56,092 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 18:02:57,235 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.66s (broke early)
+2026-11-06 18:02:58,890 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.77s (broke early)
+2026-11-06 18:02:59,237 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.80s
+2026-11-06 18:02:59,268 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=4.2s poll=4.1s adaptive=1.0s scroll=3.8s scan=0.0s
+2026-11-06 18:02:59,413 - INFO -     ↳ 🌐 [VISITING] http://www.cama.org.uk/CAMA_2022/contact-us (profile=fallback)
+2026-11-06 18:03:00,179 ♥ heartbeat seq=121 monotonic=111039.5
+2026-11-06 18:03:05,195 ♥ heartbeat seq=122 monotonic=111044.6
+2026-11-06 18:03:06,834 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:03:06,836 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:03:07,469 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.63s (broke early)
+2026-11-06 18:03:09,203 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:03:10,196 ♥ heartbeat seq=123 monotonic=111049.6
+2026-11-06 18:03:10,399 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.62s (broke early)
+2026-11-06 18:03:11,192 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.36s
+2026-11-06 18:03:11,212 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=2.3s poll=4.1s adaptive=1.0s scroll=4.4s scan=0.0s
+2026-11-06 18:03:11,228 - INFO -     ⇄ [ENGINE RETURN] 47.8s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:03:11,229 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: 2 (testing up to 5) | Section-text 'About Us' (http://www.cama.org.uk/CAMA_2022/category/about-us) -> No Links | Section-text 'Contact Us' (http://www.cama.org.uk/CAMA_2022/contact-us) -> No Links | No links found anywhere
+2026-11-06 18:03:13,249 - INFO -   [48/80] 🌐 [PLAYWRIGHT] Scraping: http://www.lucasreali-training.uk/
+2026-11-06 18:03:13,251 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#3, website='http://www.lucasreali-training.uk/')
+2026-11-06 18:03:13,392 - INFO -     ↳ 🌐 [VISITING] http://www.lucasreali-training.uk/ (profile=homepage)
+2026-11-06 18:03:15,201 ♥ heartbeat seq=124 monotonic=111054.6
+2026-11-06 18:03:20,210 ♥ heartbeat seq=125 monotonic=111059.6
+2026-11-06 18:03:25,212 ♥ heartbeat seq=126 monotonic=111064.6
+2026-11-06 18:03:28,308 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:03:28,309 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:03:28,781 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.47s (broke early)
+2026-11-06 18:03:30,228 ♥ heartbeat seq=127 monotonic=111069.6
+2026-11-06 18:03:30,463 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 18:03:31,110 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.80s
+2026-11-06 18:03:31,120 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.7s poll=12.2s adaptive=1.0s scroll=2.8s scan=0.0s
+2026-11-06 18:03:35,242 ♥ heartbeat seq=128 monotonic=111074.6
+2026-11-06 18:03:37,688 - INFO -     ⇄ [ENGINE RETURN] 24.4s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:03:37,688 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: none | No links found anywhere
+2026-11-06 18:03:39,404 - INFO - ⚙️ [SESSION RESET] Recycling browser (new UA/viewport) after 10 sites. Sleeping 19.0s...
+2026-11-06 18:03:40,244 ♥ heartbeat seq=129 monotonic=111079.6
+2026-11-06 18:03:45,261 ♥ heartbeat seq=130 monotonic=111084.6
+2026-11-06 18:03:50,277 ♥ heartbeat seq=131 monotonic=111089.6
+2026-11-06 18:03:55,288 ♥ heartbeat seq=132 monotonic=111094.6
+2026-11-06 18:03:59,420 - INFO - ⚙️ [WORKER #4] Started (scheduled session recycle) — attempt 1/3.
+2026-11-06 18:03:59,423 - INFO -   [49/80] 🌐 [PLAYWRIGHT] Scraping: http://www.curtc.net/
+2026-11-06 18:03:59,423 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='http://www.curtc.net/')
+2026-11-06 18:03:59,662 - INFO -     ↳ 🌐 [VISITING] http://www.curtc.net/ (profile=homepage)
+2026-11-06 18:04:00,303 ♥ heartbeat seq=133 monotonic=111099.7
+2026-11-06 18:04:05,305 ♥ heartbeat seq=134 monotonic=111104.7
+2026-11-06 18:04:06,587 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:04:07,350 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.76s (broke early)
+2026-11-06 18:04:08,671 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 18:04:10,001 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.60s (broke early)
+2026-11-06 18:04:10,320 ♥ heartbeat seq=135 monotonic=111109.7
+2026-11-06 18:04:10,744 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.16s
+2026-11-06 18:04:10,812 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=6.9s poll=0.0s adaptive=0.0s scroll=4.2s scan=0.1s
+2026-11-06 18:04:10,829 - INFO -     ↳ ⚠️ [CATCH-ALL HIT] region=a[href] ig=True fb=False -- continuing fallback chain for nav-region confirmation
+2026-11-06 18:04:13,487 - INFO -     ↳ 🌐 [VISITING] http://www.curtc.net/wp/contact-us (profile=fallback)
+2026-11-06 18:04:15,324 ♥ heartbeat seq=136 monotonic=111114.7
+2026-11-06 18:04:20,325 ♥ heartbeat seq=137 monotonic=111119.7
+2026-11-06 18:04:25,326 ♥ heartbeat seq=138 monotonic=111124.7
+2026-11-06 18:04:28,455 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:04:28,456 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:04:29,299 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:04:30,341 ♥ heartbeat seq=139 monotonic=111129.7
+2026-11-06 18:04:30,607 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.52s (broke early)
+2026-11-06 18:04:31,245 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.79s
+2026-11-06 18:04:31,284 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=9.9s poll=4.1s adaptive=1.0s scroll=2.8s scan=0.0s
+2026-11-06 18:04:31,303 - INFO -     ↳ ⚠️ [CATCH-ALL ACCEPTED] No nav-region hit in fallback chain -- accepting homepage catch-all as low-confidence match
+2026-11-06 18:04:31,304 - INFO -     ⇄ [ENGINE RETURN] 31.9s elapsed | status='HTTP 200' | ig=Y fb=N | watchdog=no
+2026-11-06 18:04:31,305 - INFO -     ↳ 📸 [INSTAGRAM]: cambridgerealtennis
+2026-11-06 18:04:34,442 - INFO -   [50/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cambridge-united.co.uk/
+2026-11-06 18:04:34,442 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='http://www.cambridge-united.co.uk/')
+2026-11-06 18:04:34,583 - INFO -     ↳ 🌐 [VISITING] http://www.cambridge-united.co.uk/ (profile=homepage)
+2026-11-06 18:04:35,355 ♥ heartbeat seq=140 monotonic=111134.7
+2026-11-06 18:04:37,208 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:04:37,806 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.60s (broke early)
+2026-11-06 18:04:39,046 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:04:40,172 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 18:04:40,358 ♥ heartbeat seq=141 monotonic=111139.7
+2026-11-06 18:04:41,939 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 18:04:42,404 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.20s
+2026-11-06 18:04:42,428 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.6s poll=0.0s adaptive=0.0s scroll=5.2s scan=0.0s
+2026-11-06 18:04:42,443 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:04:42,443 - INFO -     ⇄ [ENGINE RETURN] 8.0s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:04:42,443 - INFO -     ↳ 📸 [INSTAGRAM]: cambridgeunitedfc
+2026-11-06 18:04:42,444 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/OfficialCambridgeUnited
+2026-11-06 18:04:45,373 ♥ heartbeat seq=142 monotonic=111144.7
+2026-11-06 18:04:45,386 - INFO -   [51/80] ⏩ Skipping 'Pro martial arts schools kickboxing Cambridge' — no website.
+2026-11-06 18:04:45,389 - INFO -   [52/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cambridgerowing.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=8123717637174161028
+2026-11-06 18:04:45,390 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='http://www.cambridgerowing.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=8123717637174161028')
+2026-11-06 18:04:45,511 - INFO -     ↳ 🌐 [VISITING] http://www.cambridgerowing.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=8123717637174161028 (profile=homepage)
+2026-11-06 18:04:47,100 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:04:47,813 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.71s (broke early)
+2026-11-06 18:04:49,480 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 18:04:50,373 ♥ heartbeat seq=143 monotonic=111149.7
+2026-11-06 18:04:50,593 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 18:04:51,924 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.80s (broke early)
+2026-11-06 18:04:52,746 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.65s
+2026-11-06 18:04:52,764 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.6s poll=0.0s adaptive=0.0s scroll=5.6s scan=0.0s
+2026-11-06 18:04:52,784 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:04:52,784 - INFO -     ⇄ [ENGINE RETURN] 7.4s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:04:52,784 - INFO -     ↳ 📸 [INSTAGRAM]: cambridgerowing
+2026-11-06 18:04:52,785 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/cambridgerowing
+2026-11-06 18:04:54,623 - INFO -   [53/80] 🌐 [PLAYWRIGHT] Scraping: https://www.sport.cam.ac.uk/
+2026-11-06 18:04:54,624 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='https://www.sport.cam.ac.uk/')
+2026-11-06 18:04:54,738 - INFO -     ↳ 🌐 [VISITING] https://www.sport.cam.ac.uk/ (profile=homepage)
+2026-11-06 18:04:55,374 ♥ heartbeat seq=144 monotonic=111154.7
+2026-11-06 18:04:56,417 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:04:56,996 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 18:04:58,303 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.56s (broke early)
+2026-11-06 18:04:59,656 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:05:00,380 ♥ heartbeat seq=145 monotonic=111159.7
+2026-11-06 18:05:01,226 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.90s (broke early)
+2026-11-06 18:05:01,597 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.18s
+2026-11-06 18:05:01,626 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.7s poll=0.0s adaptive=0.0s scroll=5.2s scan=0.0s
+2026-11-06 18:05:01,638 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:05:01,639 - INFO -     ⇄ [ENGINE RETURN] 7.0s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:05:01,639 - INFO -     ↳ 📸 [INSTAGRAM]: camunisport
+2026-11-06 18:05:01,641 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/CamUniSport
+2026-11-06 18:05:04,395 - INFO -   [54/80] 🌐 [PLAYWRIGHT] Scraping: https://www.kingswaygolfcentre.co.uk/cambridge/?utm_source=Google&utm_medium=Organic&utm_campaign=Google_Business_Profile_Cambirdge
+2026-11-06 18:05:04,396 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='https://www.kingswaygolfcentre.co.uk/cambridge/?utm_source=Google&utm_medium=Organic&utm_campaign=Google_Business_Profile_Cambirdge')
+2026-11-06 18:05:04,510 - INFO -     ↳ 🌐 [VISITING] https://www.kingswaygolfcentre.co.uk/cambridge/?utm_source=Google&utm_medium=Organic&utm_campaign=Google_Business_Profile_Cambirdge (profile=homepage)
+2026-11-06 18:05:05,387 ♥ heartbeat seq=146 monotonic=111164.7
+2026-11-06 18:05:07,447 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:05:08,165 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 18:05:09,708 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.73s (broke early)
+2026-11-06 18:05:10,380 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.93s
+2026-11-06 18:05:10,389 ♥ heartbeat seq=147 monotonic=111169.7
+2026-11-06 18:05:10,406 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.9s poll=0.0s adaptive=0.0s scroll=2.9s scan=0.0s
+2026-11-06 18:05:10,424 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:05:10,425 - INFO -     ⇄ [ENGINE RETURN] 6.0s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:05:10,426 - INFO -     ↳ 📸 [INSTAGRAM]: kingswaygolfcentre
+2026-11-06 18:05:10,426 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/kingswaygolfcentre
+2026-11-06 18:05:12,782 - INFO -   [55/80] ⏩ Skipping 'Buloke MMA Cambridge' — no website.
+2026-11-06 18:05:12,786 - INFO -   [56/80] 🌐 [PLAYWRIGHT] Scraping: https://www.cambs-tkd.co.uk/
+2026-11-06 18:05:12,787 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='https://www.cambs-tkd.co.uk/')
+2026-11-06 18:05:12,901 - INFO -     ↳ 🌐 [VISITING] https://www.cambs-tkd.co.uk/ (profile=homepage)
+2026-11-06 18:05:15,414 ♥ heartbeat seq=148 monotonic=111174.8
+2026-11-06 18:05:20,418 ♥ heartbeat seq=149 monotonic=111179.8
+2026-11-06 18:05:25,423 ♥ heartbeat seq=150 monotonic=111184.8
+2026-11-06 18:05:27,570 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:05:27,571 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:05:28,115 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.54s (broke early)
+2026-11-06 18:05:29,441 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 18:05:30,145 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.57s
+2026-11-06 18:05:30,164 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.5s poll=12.2s adaptive=1.0s scroll=2.6s scan=0.0s
+2026-11-06 18:05:30,438 ♥ heartbeat seq=151 monotonic=111189.8
+2026-11-06 18:05:33,521 - INFO -     ↳ 🌐 [VISITING] https://www.cambs-tkd.co.uk/about (profile=fallback)
+2026-11-06 18:05:35,452 ♥ heartbeat seq=152 monotonic=111194.8
+2026-11-06 18:05:39,275 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:05:39,275 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:05:40,107 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 18:05:40,479 ♥ heartbeat seq=153 monotonic=111199.8
+2026-11-06 18:05:41,647 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.78s (broke early)
+2026-11-06 18:05:43,029 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.77s (broke early)
+2026-11-06 18:05:44,503 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.88s (broke early)
+2026-11-06 18:05:45,114 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.84s
+2026-11-06 18:05:45,127 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.7s poll=4.1s adaptive=1.0s scroll=5.8s scan=0.0s
+2026-11-06 18:05:45,248 - INFO -     ↳ 🌐 [VISITING] https://www.cambs-tkd.co.uk/contact (profile=fallback)
+2026-11-06 18:05:45,494 ♥ heartbeat seq=154 monotonic=111204.9
+2026-11-06 18:05:50,503 ♥ heartbeat seq=155 monotonic=111209.9
+2026-11-06 18:05:51,081 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:05:51,082 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:05:51,985 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.90s (broke early)
+2026-11-06 18:05:53,156 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.64s (broke early)
+2026-11-06 18:05:54,353 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.72s (broke early)
+2026-11-06 18:05:55,503 ♥ heartbeat seq=156 monotonic=111214.9
+2026-11-06 18:05:56,165 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.93s (broke early)
+2026-11-06 18:05:56,499 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.42s
+2026-11-06 18:05:56,512 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.8s poll=4.1s adaptive=1.0s scroll=5.4s scan=0.0s
+2026-11-06 18:05:56,528 - INFO -     ⇄ [ENGINE RETURN] 43.7s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:05:56,529 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: 2 (testing up to 5) | Section-text 'About Us' (https://www.cambs-tkd.co.uk/about) -> No Links | Section-text 'Contact Us' (https://www.cambs-tkd.co.uk/contact) -> No Links | No links found anywhere
+2026-11-06 18:05:58,515 - INFO -   [57/80] 🚫 Skipping 'Bushido Academy of Martial Artists' — marked permanently closed.
+2026-11-06 18:05:58,519 - INFO -   [58/80] 🌐 [PLAYWRIGHT] Scraping: https://cambridgetalentacademy.org/
+2026-11-06 18:05:58,521 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='https://cambridgetalentacademy.org/')
+2026-11-06 18:05:58,651 - INFO -     ↳ 🌐 [VISITING] https://cambridgetalentacademy.org/ (profile=homepage)
+2026-11-06 18:05:59,864 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:06:00,510 ♥ heartbeat seq=157 monotonic=111219.9
+2026-11-06 18:06:01,173 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 1.31s (broke early)
+2026-11-06 18:06:02,846 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 1.14s (broke early)
+2026-11-06 18:06:04,306 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.99s (broke early)
+2026-11-06 18:06:05,095 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.23s
+2026-11-06 18:06:05,111 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.2s poll=0.0s adaptive=0.0s scroll=5.2s scan=0.0s
+2026-11-06 18:06:05,125 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:06:05,126 - INFO -     ⇄ [ENGINE RETURN] 6.6s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:06:05,126 - INFO -     ↳ 📸 [INSTAGRAM]: cchcuk
+2026-11-06 18:06:05,126 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/cchcuk
+2026-11-06 18:06:05,520 ♥ heartbeat seq=158 monotonic=111224.9
+2026-11-06 18:06:08,463 - INFO -   [59/80] 🌐 [PLAYWRIGHT] Scraping: http://www.hillsroadsportscentre.co.uk/
+2026-11-06 18:06:08,464 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='http://www.hillsroadsportscentre.co.uk/')
+2026-11-06 18:06:08,578 - INFO -     ↳ 🌐 [VISITING] http://www.hillsroadsportscentre.co.uk/ (profile=homepage)
+2026-11-06 18:06:10,534 ♥ heartbeat seq=159 monotonic=111229.9
+2026-11-06 18:06:11,695 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:06:12,329 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.63s (broke early)
+2026-11-06 18:06:13,519 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.71s (broke early)
+2026-11-06 18:06:14,726 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.81s (broke early)
+2026-11-06 18:06:15,549 ♥ heartbeat seq=160 monotonic=111234.9
+2026-11-06 18:06:15,891 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.66s (broke early)
+2026-11-06 18:06:16,646 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.95s
+2026-11-06 18:06:16,661 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=3.1s poll=0.0s adaptive=0.0s scroll=5.0s scan=0.0s
+2026-11-06 18:06:16,674 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=False fb=True
+2026-11-06 18:06:16,674 - INFO -     ⇄ [ENGINE RETURN] 8.2s elapsed | status='HTTP 200' | ig=N fb=Y | watchdog=no
+2026-11-06 18:06:16,675 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/Hillsroadsportsandtenniscentre
+2026-11-06 18:06:19,705 - INFO -   [60/80] 🌐 [PLAYWRIGHT] Scraping: https://learn1to1footballcambridge.com/1to1-football-coaching/
+2026-11-06 18:06:19,706 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='https://learn1to1footballcambridge.com/1to1-football-coaching/')
+2026-11-06 18:06:19,816 - INFO -     ↳ 🌐 [VISITING] https://learn1to1footballcambridge.com/1to1-football-coaching/ (profile=homepage)
+2026-11-06 18:06:20,561 ♥ heartbeat seq=161 monotonic=111239.9
+2026-11-06 18:06:21,899 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:06:22,528 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.63s (broke early)
+2026-11-06 18:06:23,510 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.60s (broke early)
+2026-11-06 18:06:25,027 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:06:25,344 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.44s
+2026-11-06 18:06:25,357 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.1s poll=0.0s adaptive=0.0s scroll=3.4s scan=0.0s
+2026-11-06 18:06:25,368 - INFO -     ↳ ✅ [DIRECT HIT] region=header a[href] ig=True fb=True
+2026-11-06 18:06:25,369 - INFO -     ⇄ [ENGINE RETURN] 5.7s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:06:25,370 - INFO -     ↳ 📸 [INSTAGRAM]: learn_football_cambridge
+2026-11-06 18:06:25,370 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/Learnfootball4all
+2026-11-06 18:06:25,565 ♥ heartbeat seq=162 monotonic=111244.9
+2026-11-06 18:06:28,228 - INFO -   [61/80] 🌐 [PLAYWRIGHT] Scraping: https://cultc.soc.srcf.net/
+2026-11-06 18:06:28,231 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#4, website='https://cultc.soc.srcf.net/')
+2026-11-06 18:06:28,363 - INFO -     ↳ 🌐 [VISITING] https://cultc.soc.srcf.net/ (profile=homepage)
+2026-11-06 18:06:30,566 ♥ heartbeat seq=163 monotonic=111249.9
+2026-11-06 18:06:31,622 - INFO -     ⇄ [ENGINE RETURN] 3.4s elapsed | status='HTTP 500' | ig=N fb=N | watchdog=no
+2026-11-06 18:06:31,622 - INFO -     ↳ ⏩ [NO LINKS] Not attempted - homepage failed to load
+2026-11-06 18:06:33,296 - INFO - ⚙️ [SESSION RESET] Recycling browser (new UA/viewport) after 10 sites. Sleeping 24.9s...
+2026-11-06 18:06:35,567 ♥ heartbeat seq=164 monotonic=111254.9
+2026-11-06 18:06:40,567 ♥ heartbeat seq=165 monotonic=111259.9
+2026-11-06 18:06:45,582 ♥ heartbeat seq=166 monotonic=111264.9
+2026-11-06 18:06:50,584 ♥ heartbeat seq=167 monotonic=111269.9
+2026-11-06 18:06:55,597 ♥ heartbeat seq=168 monotonic=111275.0
+2026-11-06 18:06:59,311 - INFO - ⚙️ [WORKER #5] Started (scheduled session recycle) — attempt 1/3.
+2026-11-06 18:06:59,323 - INFO -   [62/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cambridgekungfu.com/
+2026-11-06 18:06:59,365 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='http://www.cambridgekungfu.com/')
+2026-11-06 18:06:59,538 - INFO -     ↳ 🌐 [VISITING] http://www.cambridgekungfu.com/ (profile=homepage)
+2026-11-06 18:07:00,604 ♥ heartbeat seq=169 monotonic=111280.0
+2026-11-06 18:07:04,248 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:07:04,999 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.74s (broke early)
+2026-11-06 18:07:05,609 ♥ heartbeat seq=170 monotonic=111285.0
+2026-11-06 18:07:06,084 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.59s (broke early)
+2026-11-06 18:07:06,524 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.28s
+2026-11-06 18:07:06,550 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=4.7s poll=0.0s adaptive=0.0s scroll=2.3s scan=0.0s
+2026-11-06 18:07:06,619 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=False fb=True
+2026-11-06 18:07:06,621 - INFO -     ⇄ [ENGINE RETURN] 7.2s elapsed | status='HTTP 200' | ig=N fb=Y | watchdog=no
+2026-11-06 18:07:06,621 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/CambridgeKungFu
+2026-11-06 18:07:09,136 - INFO -   [63/80] 🌐 [PLAYWRIGHT] Scraping: https://www.pakua.com/school/cambridge-uk/
+2026-11-06 18:07:09,139 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='https://www.pakua.com/school/cambridge-uk/')
+2026-11-06 18:07:09,255 - INFO -     ↳ 🌐 [VISITING] https://www.pakua.com/school/cambridge-uk/ (profile=homepage)
+2026-11-06 18:07:10,611 ♥ heartbeat seq=171 monotonic=111290.0
+2026-11-06 18:07:11,516 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:07:12,189 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.67s (broke early)
+2026-11-06 18:07:13,897 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 18:07:15,380 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.73s (broke early)
+2026-11-06 18:07:15,614 ♥ heartbeat seq=172 monotonic=111295.0
+2026-11-06 18:07:16,020 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.50s
+2026-11-06 18:07:16,052 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.3s poll=0.0s adaptive=0.0s scroll=4.5s scan=0.0s
+2026-11-06 18:07:16,073 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:07:16,074 - INFO -     ⇄ [ENGINE RETURN] 6.9s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:07:16,074 - INFO -     ↳ 📸 [INSTAGRAM]: pakua.international
+2026-11-06 18:07:16,075 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/pakua.international
+2026-11-06 18:07:18,175 - INFO -   [64/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cambridgebuddhistcentre.com/
+2026-11-06 18:07:18,176 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='http://www.cambridgebuddhistcentre.com/')
+2026-11-06 18:07:18,313 - INFO -     ↳ 🌐 [VISITING] http://www.cambridgebuddhistcentre.com/ (profile=homepage)
+2026-11-06 18:07:20,630 ♥ heartbeat seq=173 monotonic=111300.0
+2026-11-06 18:07:20,935 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:07:21,468 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.53s (broke early)
+2026-11-06 18:07:23,076 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.77s (broke early)
+2026-11-06 18:07:23,415 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.48s
+2026-11-06 18:07:23,430 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.6s poll=0.0s adaptive=0.0s scroll=2.5s scan=0.0s
+2026-11-06 18:07:23,446 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="nav" i] a[href] ig=True fb=True
+2026-11-06 18:07:23,446 - INFO -     ⇄ [ENGINE RETURN] 5.3s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:07:23,447 - INFO -     ↳ 📸 [INSTAGRAM]: cambuddhist
+2026-11-06 18:07:23,447 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/CambridgeBuddhistCentre
+2026-11-06 18:07:25,413 - INFO -   [65/80] 🌐 [PLAYWRIGHT] Scraping: https://www.theleys.net/leys-leisure/
+2026-11-06 18:07:25,415 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='https://www.theleys.net/leys-leisure/')
+2026-11-06 18:07:25,531 - INFO -     ↳ 🌐 [VISITING] https://www.theleys.net/leys-leisure/ (profile=homepage)
+2026-11-06 18:07:25,629 ♥ heartbeat seq=174 monotonic=111305.0
+2026-11-06 18:07:26,704 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:07:27,491 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 18:07:28,967 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:07:30,544 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.69s (broke early)
+2026-11-06 18:07:30,630 ♥ heartbeat seq=175 monotonic=111310.0
+2026-11-06 18:07:31,091 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.39s
+2026-11-06 18:07:31,119 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.2s poll=0.0s adaptive=0.0s scroll=4.4s scan=0.0s
+2026-11-06 18:07:31,144 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:07:31,145 - INFO -     ⇄ [ENGINE RETURN] 5.7s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:07:31,146 - INFO -     ↳ 📸 [INSTAGRAM]: leyscambridge
+2026-11-06 18:07:31,146 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/theleysschoolcambridge
+2026-11-06 18:07:32,714 - INFO -   [66/80] ⏩ Skipping 'All-Starz Football Academy Limited' — no website.
+2026-11-06 18:07:32,718 - INFO -   [67/80] 🌐 [PLAYWRIGHT] Scraping: https://bauermove.com/
+2026-11-06 18:07:32,718 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='https://bauermove.com/')
+2026-11-06 18:07:32,830 - INFO -     ↳ 🌐 [VISITING] https://bauermove.com/ (profile=homepage)
+2026-11-06 18:07:33,722 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:07:34,346 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.62s (broke early)
+2026-11-06 18:07:35,645 ♥ heartbeat seq=176 monotonic=111315.0
+2026-11-06 18:07:36,012 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.78s (broke early)
+2026-11-06 18:07:37,017 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.62s (broke early)
+2026-11-06 18:07:38,175 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:07:38,848 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.13s
+2026-11-06 18:07:38,866 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=0.9s poll=0.0s adaptive=0.0s scroll=5.1s scan=0.0s
+2026-11-06 18:07:38,885 - INFO -     ↳ ✅ [DIRECT HIT] region=[class*="social" i] a[href] ig=True fb=False
+2026-11-06 18:07:38,886 - INFO -     ⇄ [ENGINE RETURN] 6.2s elapsed | status='HTTP 200' | ig=Y fb=N | watchdog=no
+2026-11-06 18:07:38,887 - INFO -     ↳ 📸 [INSTAGRAM]: bauer_move
+2026-11-06 18:07:40,486 - INFO -   [68/80] 🌐 [PLAYWRIGHT] Scraping: https://www.dl-training.co.uk/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=17843330346083060410
+2026-11-06 18:07:40,486 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='https://www.dl-training.co.uk/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=17843330346083060410')
+2026-11-06 18:07:40,600 - INFO -     ↳ 🌐 [VISITING] https://www.dl-training.co.uk/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=17843330346083060410 (profile=homepage)
+2026-11-06 18:07:40,657 ♥ heartbeat seq=177 monotonic=111320.0
+2026-11-06 18:07:41,446 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:07:42,156 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.71s (broke early)
+2026-11-06 18:07:43,895 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.89s (broke early)
+2026-11-06 18:07:45,019 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.49s (broke early)
+2026-11-06 18:07:45,662 ♥ heartbeat seq=178 monotonic=111325.0
+2026-11-06 18:07:46,054 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.67s (broke early)
+2026-11-06 18:07:46,932 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.49s
+2026-11-06 18:07:46,946 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=0.8s poll=0.0s adaptive=0.0s scroll=5.5s scan=0.0s
+2026-11-06 18:07:46,962 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:07:46,962 - INFO -     ⇄ [ENGINE RETURN] 6.5s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:07:46,965 - INFO -     ↳ 📸 [INSTAGRAM]: dltraining.pt
+2026-11-06 18:07:46,965 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/DL-Training-111744807995662
+2026-11-06 18:07:48,507 - INFO -   [69/80] 🌐 [PLAYWRIGHT] Scraping: https://postdocsoc.trin.cam.ac.uk/sports-facilities-and-gym/
+2026-11-06 18:07:48,508 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='https://postdocsoc.trin.cam.ac.uk/sports-facilities-and-gym/')
+2026-11-06 18:07:48,620 - INFO -     ↳ 🌐 [VISITING] https://postdocsoc.trin.cam.ac.uk/sports-facilities-and-gym/ (profile=homepage)
+2026-11-06 18:07:50,675 ♥ heartbeat seq=179 monotonic=111330.0
+2026-11-06 18:07:55,677 ♥ heartbeat seq=180 monotonic=111335.0
+2026-11-06 18:08:00,678 ♥ heartbeat seq=181 monotonic=111340.0
+2026-11-06 18:08:04,541 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:08:04,542 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:08:05,299 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.76s (broke early)
+2026-11-06 18:08:05,678 ♥ heartbeat seq=182 monotonic=111345.0
+2026-11-06 18:08:06,888 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.77s (broke early)
+2026-11-06 18:08:08,324 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.67s (broke early)
+2026-11-06 18:08:09,616 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 18:08:10,222 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.68s
+2026-11-06 18:08:10,235 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.7s poll=12.2s adaptive=1.0s scroll=5.7s scan=0.0s
+2026-11-06 18:08:10,250 - INFO -     ⇄ [ENGINE RETURN] 21.7s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:08:10,251 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Skipped -- input URL path '/sports-facilities-and-gym/' isn't a recognized single-page slug (e.g. /about, /home); likely a franchisee/partner subpath where a domain-root sitemap would answer for a different site | Section-text candidates: none | No links found anywhere
+2026-11-06 18:08:10,693 ♥ heartbeat seq=183 monotonic=111350.0
+2026-11-06 18:08:13,408 - INFO -   [70/80] 🌐 [PLAYWRIGHT] Scraping: https://www.cambridgefutsal.club/
+2026-11-06 18:08:13,409 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='https://www.cambridgefutsal.club/')
+2026-11-06 18:08:13,521 - INFO -     ↳ 🌐 [VISITING] https://www.cambridgefutsal.club/ (profile=homepage)
+2026-11-06 18:08:14,628 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:08:15,278 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 18:08:15,695 ♥ heartbeat seq=184 monotonic=111355.1
+2026-11-06 18:08:16,439 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.76s (broke early)
+2026-11-06 18:08:16,936 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.31s
+2026-11-06 18:08:16,950 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.1s poll=0.0s adaptive=0.0s scroll=2.3s scan=0.0s
+2026-11-06 18:08:16,965 - INFO -     ↳ ✅ [DIRECT HIT] region=footer a[href] ig=True fb=True
+2026-11-06 18:08:16,966 - INFO -     ⇄ [ENGINE RETURN] 3.6s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:08:16,966 - INFO -     ↳ 📸 [INSTAGRAM]: camfutsalclub
+2026-11-06 18:08:16,966 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/CambridgeFutsalClub
+2026-11-06 18:08:20,329 - INFO -   [71/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cambridgegolfdrivingrange.co.uk/
+2026-11-06 18:08:20,333 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='http://www.cambridgegolfdrivingrange.co.uk/')
+2026-11-06 18:08:20,464 - INFO -     ↳ 🌐 [VISITING] http://www.cambridgegolfdrivingrange.co.uk/ (profile=homepage)
+2026-11-06 18:08:20,713 ♥ heartbeat seq=185 monotonic=111360.1
+2026-11-06 18:08:25,724 ♥ heartbeat seq=186 monotonic=111365.1
+2026-11-06 18:08:30,725 ♥ heartbeat seq=187 monotonic=111370.1
+2026-11-06 18:08:35,725 ♥ heartbeat seq=188 monotonic=111375.1
+2026-11-06 18:08:39,302 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:08:39,302 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:08:40,016 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.71s (broke early)
+2026-11-06 18:08:40,735 ♥ heartbeat seq=189 monotonic=111380.1
+2026-11-06 18:08:41,342 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 18:08:42,969 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.77s (broke early)
+2026-11-06 18:08:43,540 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.24s
+2026-11-06 18:08:43,552 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=5.6s poll=12.2s adaptive=1.0s scroll=4.2s scan=0.0s
+2026-11-06 18:08:45,742 ♥ heartbeat seq=190 monotonic=111385.1
+2026-11-06 18:08:48,664 - INFO -     ↳ 🌐 [VISITING] https://www.cambridgegolfdrivingrange.co.uk (profile=fallback)
+2026-11-06 18:08:50,743 ♥ heartbeat seq=191 monotonic=111390.1
+2026-11-06 18:08:55,399 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:08:55,399 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:08:55,753 ♥ heartbeat seq=192 monotonic=111395.1
+2026-11-06 18:08:55,981 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 18:08:57,536 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.91s (broke early)
+2026-11-06 18:08:59,304 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 18:09:00,150 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.75s
+2026-11-06 18:09:00,167 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.6s poll=4.1s adaptive=1.0s scroll=4.8s scan=0.0s
+2026-11-06 18:09:00,295 - INFO -     ↳ 🌐 [VISITING] https://www.cambridgegolfdrivingrange.co.uk/about-us (profile=fallback)
+2026-11-06 18:09:00,765 ♥ heartbeat seq=193 monotonic=111400.1
+2026-11-06 18:09:05,775 ♥ heartbeat seq=194 monotonic=111405.1
+2026-11-06 18:09:08,346 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:09:08,347 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:09:09,095 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.75s (broke early)
+2026-11-06 18:09:10,322 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.75s (broke early)
+2026-11-06 18:09:10,789 ♥ heartbeat seq=195 monotonic=111410.1
+2026-11-06 18:09:11,680 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.80s (broke early)
+2026-11-06 18:09:12,481 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.13s
+2026-11-06 18:09:12,494 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=3.0s poll=4.1s adaptive=1.0s scroll=4.1s scan=0.0s
+2026-11-06 18:09:12,631 - INFO -     ↳ 🌐 [VISITING] https://www.cambridgegolfdrivingrange.co.uk/contact-us (profile=fallback)
+2026-11-06 18:09:15,801 ♥ heartbeat seq=196 monotonic=111415.2
+2026-11-06 18:09:20,656 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:09:20,658 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:09:20,817 ♥ heartbeat seq=197 monotonic=111420.2
+2026-11-06 18:09:21,274 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.62s (broke early)
+2026-11-06 18:09:22,800 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 18:09:23,709 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 18:09:24,274 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.62s
+2026-11-06 18:09:24,285 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=3.0s poll=4.1s adaptive=1.0s scroll=3.6s scan=0.0s
+2026-11-06 18:09:24,302 - INFO -     ⇄ [ENGINE RETURN] 64.0s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:09:24,302 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Found at /sitemap.xml (0 URLs total, 0 matched section keywords) | Section-text candidates: 3 (testing up to 5) | Section-text 'Home' (https://www.cambridgegolfdrivingrange.co.uk) -> No Links | Section-text 'About Us' (https://www.cambridgegolfdrivingrange.co.uk/about-us) -> No Links | Section-text 'Contact Us' (https://www.cambridgegolfdrivingrange.co.uk/contact-us) -> No Links | No links found anywhere
+2026-11-06 18:09:25,820 ♥ heartbeat seq=198 monotonic=111425.2
+2026-11-06 18:09:26,861 - INFO -   [72/80] 🌐 [PLAYWRIGHT] Scraping: http://www.shodokancambridge.com/
+2026-11-06 18:09:26,862 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#5, website='http://www.shodokancambridge.com/')
+2026-11-06 18:09:26,988 - INFO -     ↳ 🌐 [VISITING] http://www.shodokancambridge.com/ (profile=homepage)
+2026-11-06 18:09:28,037 - INFO -     ⇄ [ENGINE RETURN] 1.2s elapsed | status='HTTP 403' | ig=N fb=N | watchdog=no
+2026-11-06 18:09:28,043 - INFO -     ↳ ⏩ [NO LINKS] Not attempted - homepage failed to load
+2026-11-06 18:09:30,826 ♥ heartbeat seq=199 monotonic=111430.2
+2026-11-06 18:09:30,851 - INFO - ⚙️ [SESSION RESET] Recycling browser (new UA/viewport) after 10 sites. Sleeping 21.7s...
+2026-11-06 18:09:35,838 ♥ heartbeat seq=200 monotonic=111435.2
+2026-11-06 18:09:40,852 ♥ heartbeat seq=201 monotonic=111440.2
+2026-11-06 18:09:45,857 ♥ heartbeat seq=202 monotonic=111445.2
+2026-11-06 18:09:50,863 ♥ heartbeat seq=203 monotonic=111450.2
+2026-11-06 18:09:53,679 - INFO - ⚙️ [WORKER #6] Started (scheduled session recycle) — attempt 1/3.
+2026-11-06 18:09:53,687 - INFO -   [73/80] 🌐 [PLAYWRIGHT] Scraping: http://www.cambridgetemplekarate.co.uk/
+2026-11-06 18:09:53,707 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#6, website='http://www.cambridgetemplekarate.co.uk/')
+2026-11-06 18:09:54,007 - INFO -     ↳ 🌐 [VISITING] http://www.cambridgetemplekarate.co.uk/ (profile=homepage)
+2026-11-06 18:09:55,872 ♥ heartbeat seq=204 monotonic=111455.2
+2026-11-06 18:10:00,881 ♥ heartbeat seq=205 monotonic=111460.2
+2026-11-06 18:10:05,895 ♥ heartbeat seq=206 monotonic=111465.3
+2026-11-06 18:10:09,348 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:10:09,350 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:10:10,032 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.68s (broke early)
+2026-11-06 18:10:10,897 ♥ heartbeat seq=207 monotonic=111470.3
+2026-11-06 18:10:11,593 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 18:10:13,074 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.69s (broke early)
+2026-11-06 18:10:13,803 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.45s
+2026-11-06 18:10:13,813 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.2s poll=12.1s adaptive=1.0s scroll=4.5s scan=0.0s
+2026-11-06 18:10:15,916 ♥ heartbeat seq=208 monotonic=111475.3
+2026-11-06 18:10:20,450 - INFO -     ↳ 🌐 [VISITING] https://www.cambridgetemplekarate.co.uk/about-wado-ryu-karate (profile=fallback)
+2026-11-06 18:10:20,931 ♥ heartbeat seq=209 monotonic=111480.3
+2026-11-06 18:10:25,941 ♥ heartbeat seq=210 monotonic=111485.3
+2026-11-06 18:10:26,485 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.1s -- anchor count still growing
+2026-11-06 18:10:26,490 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:10:27,571 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 1.08s (broke early)
+2026-11-06 18:10:29,018 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.89s (broke early)
+2026-11-06 18:10:30,473 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 1.01s (broke early)
+2026-11-06 18:10:30,855 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.37s
+2026-11-06 18:10:30,926 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.7s poll=4.2s adaptive=1.1s scroll=4.4s scan=0.1s
+2026-11-06 18:10:31,017 ♥ heartbeat seq=211 monotonic=111490.4
+2026-11-06 18:10:31,026 - INFO -     ⇄ [ENGINE RETURN] 37.3s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:10:31,033 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: 1 (testing up to 5) | Section-text 'About Wado-Ryu Karate' (https://www.cambridgetemplekarate.co.uk/about-wado-ryu-karate) -> No Links | No links found anywhere
+2026-11-06 18:10:33,137 - INFO -   [74/80] 🌐 [PLAYWRIGHT] Scraping: https://www.collegegolferonline.com/
+2026-11-06 18:10:33,142 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#6, website='https://www.collegegolferonline.com/')
+2026-11-06 18:10:34,043 - INFO -     ↳ 🌐 [VISITING] https://www.collegegolferonline.com/ (profile=homepage)
+2026-11-06 18:10:36,055 ♥ heartbeat seq=212 monotonic=111495.4
+2026-11-06 18:10:41,061 ♥ heartbeat seq=213 monotonic=111500.4
+2026-11-06 18:10:46,071 ♥ heartbeat seq=214 monotonic=111505.4
+2026-11-06 18:10:51,080 ♥ heartbeat seq=215 monotonic=111510.4
+2026-11-06 18:10:52,357 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:10:52,358 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:10:53,168 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.81s (broke early)
+2026-11-06 18:10:54,516 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.91s (broke early)
+2026-11-06 18:10:55,413 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.06s
+2026-11-06 18:10:55,428 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=5.0s poll=12.2s adaptive=1.0s scroll=3.1s scan=0.0s
+2026-11-06 18:10:56,087 ♥ heartbeat seq=216 monotonic=111515.4
+2026-11-06 18:11:01,089 ♥ heartbeat seq=217 monotonic=111520.4
+2026-11-06 18:11:06,103 ♥ heartbeat seq=218 monotonic=111525.5
+2026-11-06 18:11:09,513 - INFO -     ⇄ [ENGINE RETURN] 36.4s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:11:09,516 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Not Found (tried sitemap.xml / sitemap_index.xml / wp-sitemap.xml / sitemap/sitemap.xml) | Section-text candidates: none | No links found anywhere
+2026-11-06 18:11:11,109 ♥ heartbeat seq=219 monotonic=111530.5
+2026-11-06 18:11:11,654 - INFO -   [75/80] 🌐 [PLAYWRIGHT] Scraping: https://cambridge-mma.gymdesk.com/page/sub-grappling
+2026-11-06 18:11:11,658 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#6, website='https://cambridge-mma.gymdesk.com/page/sub-grappling')
+2026-11-06 18:11:11,805 - INFO -     ↳ 🌐 [VISITING] https://cambridge-mma.gymdesk.com/page/sub-grappling (profile=homepage)
+2026-11-06 18:11:12,233 - INFO -     ⇄ [ENGINE RETURN] 0.6s elapsed | status='HTTP 403' | ig=N fb=N | watchdog=no
+2026-11-06 18:11:12,238 - INFO -     ↳ ⏩ [NO LINKS] Not attempted - homepage failed to load
+2026-11-06 18:11:14,064 - INFO -   [76/80] 🌐 [PLAYWRIGHT] Scraping: https://active.tela.org.uk/
+2026-11-06 18:11:14,066 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#6, website='https://active.tela.org.uk/')
+2026-11-06 18:11:14,237 - INFO -     ↳ 🌐 [VISITING] https://active.tela.org.uk/ (profile=homepage)
+2026-11-06 18:11:16,156 ♥ heartbeat seq=220 monotonic=111535.5
+2026-11-06 18:11:21,167 ♥ heartbeat seq=221 monotonic=111540.5
+2026-11-06 18:11:26,173 ♥ heartbeat seq=222 monotonic=111545.5
+2026-11-06 18:11:29,353 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:11:29,359 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:11:30,153 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 18:11:31,174 ♥ heartbeat seq=223 monotonic=111550.5
+2026-11-06 18:11:31,841 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.88s (broke early)
+2026-11-06 18:11:32,197 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.84s
+2026-11-06 18:11:32,215 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.9s poll=12.2s adaptive=1.0s scroll=2.8s scan=0.0s
+2026-11-06 18:11:36,176 ♥ heartbeat seq=224 monotonic=111555.5
+2026-11-06 18:11:36,874 - INFO -     ↳ 🌐 [VISITING] https://active.tela.org.uk/impington/about-us/ (profile=fallback)
+2026-11-06 18:11:41,185 ♥ heartbeat seq=225 monotonic=111560.5
+2026-11-06 18:11:42,685 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:11:42,686 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:11:43,273 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.59s (broke early)
+2026-11-06 18:11:44,453 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.58s (broke early)
+2026-11-06 18:11:45,490 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 18:11:46,201 ♥ heartbeat seq=226 monotonic=111565.6
+2026-11-06 18:11:46,957 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.62s (broke early)
+2026-11-06 18:11:47,263 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.58s
+2026-11-06 18:11:47,287 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.7s poll=4.1s adaptive=1.0s scroll=4.6s scan=0.0s
+2026-11-06 18:11:47,477 - INFO -     ↳ 🌐 [VISITING] https://active.tela.org.uk/witchford/about-us/ (profile=fallback)
+2026-11-06 18:11:51,203 ♥ heartbeat seq=227 monotonic=111570.6
+2026-11-06 18:11:53,595 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:11:53,596 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:11:54,248 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 18:11:55,676 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.94s (broke early)
+2026-11-06 18:11:56,113 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.52s
+2026-11-06 18:11:56,128 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.0s poll=4.1s adaptive=1.0s scroll=2.5s scan=0.0s
+2026-11-06 18:11:56,218 ♥ heartbeat seq=228 monotonic=111575.6
+2026-11-06 18:11:56,270 - INFO -     ↳ 🌐 [VISITING] https://active.tela.org.uk/chesterton/about-us/ (profile=fallback)
+2026-11-06 18:12:01,230 ♥ heartbeat seq=229 monotonic=111580.6
+2026-11-06 18:12:02,030 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:12:02,031 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:12:02,856 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 18:12:04,296 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.64s (broke early)
+2026-11-06 18:12:05,674 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.52s (broke early)
+2026-11-06 18:12:06,250 ♥ heartbeat seq=230 monotonic=111585.6
+2026-11-06 18:12:06,804 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 18:12:07,397 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.37s
+2026-11-06 18:12:07,419 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.7s poll=4.0s adaptive=1.0s scroll=5.4s scan=0.0s
+2026-11-06 18:12:07,565 - INFO -     ↳ 🌐 [VISITING] https://active.tela.org.uk/impington/contact-us/ (profile=fallback)
+2026-11-06 18:12:11,257 ♥ heartbeat seq=231 monotonic=111590.6
+2026-11-06 18:12:13,329 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:12:13,330 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:12:13,981 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 18:12:15,085 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.75s (broke early)
+2026-11-06 18:12:15,515 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.18s
+2026-11-06 18:12:15,536 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.6s poll=4.1s adaptive=1.0s scroll=2.2s scan=0.0s
+2026-11-06 18:12:15,696 - INFO -     ↳ 🌐 [VISITING] https://active.tela.org.uk/chesterton/contact-us/ (profile=fallback)
+2026-11-06 18:12:16,264 ♥ heartbeat seq=232 monotonic=111595.6
+2026-11-06 18:12:21,278 ♥ heartbeat seq=233 monotonic=111600.6
+2026-11-06 18:12:21,667 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.1s -- anchor count still growing
+2026-11-06 18:12:21,668 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:12:22,513 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:12:23,869 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 18:12:25,111 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.64s (broke early)
+2026-11-06 18:12:25,704 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.04s
+2026-11-06 18:12:25,730 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.8s poll=4.1s adaptive=1.1s scroll=4.0s scan=0.0s
+2026-11-06 18:12:25,933 - INFO -     ↳ 🌐 [VISITING] https://active.tela.org.uk/witchford/contact-us/ (profile=fallback)
+2026-11-06 18:12:26,281 ♥ heartbeat seq=234 monotonic=111605.6
+2026-11-06 18:12:26,761 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:12:27,593 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 18:12:28,533 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.51s (broke early)
+2026-11-06 18:12:29,725 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.68s (broke early)
+2026-11-06 18:12:30,917 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.52s (broke early)
+2026-11-06 18:12:31,295 ♥ heartbeat seq=235 monotonic=111610.7
+2026-11-06 18:12:31,769 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.01s
+2026-11-06 18:12:31,785 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=0.8s poll=0.0s adaptive=0.0s scroll=5.0s scan=0.0s
+2026-11-06 18:12:31,801 - INFO -     ↳ ✅ [SITEMAP HIT] https://active.tela.org.uk/witchford/contact-us/
+2026-11-06 18:12:31,802 - INFO -     ⇄ [ENGINE RETURN] 77.7s elapsed | status='HTTP 200' | ig=N fb=Y | watchdog=no
+2026-11-06 18:12:31,802 - INFO -     ↳ 👤 [FACEBOOK]: https://facebook.com/WVCSportsCentre
+2026-11-06 18:12:34,009 - INFO -   [77/80] 🌐 [PLAYWRIGHT] Scraping: http://www.tonbo-aikido.org/
+2026-11-06 18:12:34,009 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#6, website='http://www.tonbo-aikido.org/')
+2026-11-06 18:12:34,132 - INFO -     ↳ 🌐 [VISITING] http://www.tonbo-aikido.org/ (profile=homepage)
+2026-11-06 18:12:36,297 ♥ heartbeat seq=236 monotonic=111615.7
+2026-11-06 18:12:36,777 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:12:37,309 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.53s (broke early)
+2026-11-06 18:12:38,564 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.73s (broke early)
+2026-11-06 18:12:39,877 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.84s (broke early)
+2026-11-06 18:12:41,091 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.65s (broke early)
+2026-11-06 18:12:41,298 ♥ heartbeat seq=237 monotonic=111620.7
+2026-11-06 18:12:41,847 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 5.07s
+2026-11-06 18:12:41,864 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.6s poll=0.0s adaptive=0.0s scroll=5.1s scan=0.0s
+2026-11-06 18:12:41,877 - INFO -     ↳ ✅ [DIRECT HIT] region=header a[href] ig=True fb=True
+2026-11-06 18:12:41,879 - INFO -     ⇄ [ENGINE RETURN] 7.9s elapsed | status='HTTP 200' | ig=Y fb=Y | watchdog=no
+2026-11-06 18:12:41,880 - INFO -     ↳ 📸 [INSTAGRAM]: tonbo.aikido
+2026-11-06 18:12:41,880 - INFO -     ↳ 👤 [FACEBOOK]: https://www.facebook.com/groups/tonboaikido
+2026-11-06 18:12:43,749 - INFO -   [78/80] 🌐 [PLAYWRIGHT] Scraping: http://krav-maga-cambridge.co.uk/
+2026-11-06 18:12:43,750 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#6, website='http://krav-maga-cambridge.co.uk/')
+2026-11-06 18:12:43,874 - INFO -     ↳ 🌐 [VISITING] http://krav-maga-cambridge.co.uk/ (profile=homepage)
+2026-11-06 18:12:46,301 ♥ heartbeat seq=238 monotonic=111625.7
+2026-11-06 18:12:51,306 ♥ heartbeat seq=239 monotonic=111630.7
+2026-11-06 18:12:56,308 ♥ heartbeat seq=240 monotonic=111635.7
+2026-11-06 18:12:59,278 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:12:59,279 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:13:00,069 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.79s (broke early)
+2026-11-06 18:13:01,309 ♥ heartbeat seq=241 monotonic=111640.7
+2026-11-06 18:13:01,681 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.87s (broke early)
+2026-11-06 18:13:03,223 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.82s (broke early)
+2026-11-06 18:13:03,788 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.51s
+2026-11-06 18:13:03,809 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=2.2s poll=12.2s adaptive=1.0s scroll=4.5s scan=0.0s
+2026-11-06 18:13:06,319 ♥ heartbeat seq=242 monotonic=111645.7
+2026-11-06 18:13:07,566 - INFO -     ↳ 🌐 [VISITING] https://krav-maga-cambridge.co.uk/about-british-krav-maga (profile=fallback)
+2026-11-06 18:13:11,319 ♥ heartbeat seq=243 monotonic=111650.7
+2026-11-06 18:13:14,142 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:13:14,144 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:13:14,716 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.57s (broke early)
+2026-11-06 18:13:15,754 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.68s (broke early)
+2026-11-06 18:13:16,326 ♥ heartbeat seq=244 monotonic=111655.7
+2026-11-06 18:13:16,530 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.39s
+2026-11-06 18:13:16,562 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.5s poll=4.1s adaptive=1.0s scroll=2.4s scan=0.0s
+2026-11-06 18:13:16,593 - INFO -     ⇄ [ENGINE RETURN] 32.8s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:13:16,597 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Found at /sitemap.xml (0 URLs total, 0 matched section keywords) | Section-text candidates: 1 (testing up to 5) | Section-text 'About British Krav Maga' (https://krav-maga-cambridge.co.uk/about-british-krav-maga) -> No Links | No links found anywhere
+2026-11-06 18:13:19,491 - INFO -   [79/80] 🌐 [PLAYWRIGHT] Scraping: https://www.fwckungfu.com/clubs/cambridge-university/
+2026-11-06 18:13:19,495 - INFO -     ⇄ [ENGINE CALL] resolve_social_links(worker=#6, website='https://www.fwckungfu.com/clubs/cambridge-university/')
+2026-11-06 18:13:19,665 - INFO -     ↳ 🌐 [VISITING] https://www.fwckungfu.com/clubs/cambridge-university/ (profile=homepage)
+2026-11-06 18:13:21,341 ♥ heartbeat seq=245 monotonic=111660.7
+2026-11-06 18:13:26,353 ♥ heartbeat seq=246 monotonic=111665.7
+2026-11-06 18:13:31,359 ♥ heartbeat seq=247 monotonic=111670.7
+2026-11-06 18:13:34,414 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:13:34,415 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:13:35,166 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.75s (broke early)
+2026-11-06 18:13:36,296 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.75s (broke early)
+2026-11-06 18:13:36,359 ♥ heartbeat seq=248 monotonic=111675.7
+2026-11-06 18:13:37,692 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.95s (broke early)
+2026-11-06 18:13:38,248 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.83s
+2026-11-06 18:13:38,275 - INFO -     ↳ ⏱ [PHASES] profile=homepage goto=1.5s poll=12.2s adaptive=1.0s scroll=3.8s scan=0.0s
+2026-11-06 18:13:38,406 - INFO -     ↳ 🌐 [VISITING] https://www.fwckungfu.com (profile=fallback)
+2026-11-06 18:13:41,375 ♥ heartbeat seq=249 monotonic=111680.7
+2026-11-06 18:13:44,904 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:13:44,905 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 4 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:13:45,737 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.83s (broke early)
+2026-11-06 18:13:46,399 ♥ heartbeat seq=250 monotonic=111685.8
+2026-11-06 18:13:46,937 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.86s (broke early)
+2026-11-06 18:13:48,111 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.68s (broke early)
+2026-11-06 18:13:49,032 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.53s (broke early)
+2026-11-06 18:13:49,481 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 4.58s
+2026-11-06 18:13:49,504 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=1.4s poll=4.1s adaptive=1.0s scroll=4.6s scan=0.0s
+2026-11-06 18:13:49,628 - INFO -     ↳ 🌐 [VISITING] https://www.fwckungfu.com/what-we-do (profile=fallback)
+2026-11-06 18:13:51,405 ♥ heartbeat seq=251 monotonic=111690.8
+2026-11-06 18:13:56,422 ♥ heartbeat seq=252 monotonic=111695.8
+2026-11-06 18:13:57,097 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:13:57,098 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 3 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:13:57,699 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.60s (broke early)
+2026-11-06 18:13:58,931 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.77s (broke early)
+2026-11-06 18:14:00,187 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.59s (broke early)
+2026-11-06 18:14:01,064 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 3.97s
+2026-11-06 18:14:01,101 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=2.3s poll=4.1s adaptive=1.0s scroll=4.0s scan=0.0s
+2026-11-06 18:14:01,220 - INFO -     ↳ 🌐 [VISITING] https://www.fwckungfu.com/contact-us (profile=fallback)
+2026-11-06 18:14:01,471 ♥ heartbeat seq=253 monotonic=111700.8
+2026-11-06 18:14:06,472 ♥ heartbeat seq=254 monotonic=111705.8
+2026-11-06 18:14:09,077 - INFO -     ↳ ⏳ [ADAPTIVE WAIT] Extended 1.0s -- anchor count still growing
+2026-11-06 18:14:09,077 - INFO -     ↳ 🔃 [SCROLL] Starting jitter sequence -- 2 outer round(s) planned, 15s wall-clock budget
+2026-11-06 18:14:10,027 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.95s (broke early)
+2026-11-06 18:14:11,138 - INFO -     ↳ 🔃 [SCROLL] 2/10 rounds, 0.64s (broke early)
+2026-11-06 18:14:11,472 ♥ heartbeat seq=255 monotonic=111710.8
+2026-11-06 18:14:11,760 - INFO -     ↳ 🔃 [SCROLL] Jitter sequence complete -- total 2.68s
+2026-11-06 18:14:11,784 - INFO -     ↳ ⏱ [PHASES] profile=fallback goto=2.8s poll=4.1s adaptive=1.0s scroll=2.7s scan=0.0s
+2026-11-06 18:14:11,816 - INFO -     ⇄ [ENGINE RETURN] 52.3s elapsed | status='HTTP 200 + No Links Found Anywhere' | ig=N fb=N | watchdog=no
+2026-11-06 18:14:11,834 - INFO -     ↳ ⏩ [NO LINKS] Homepage: no direct social links in scoped regions | Sitemap: Skipped -- input URL path '/clubs/cambridge-university/' isn't a recognized single-page slug (e.g. /about, /home); likely a franchisee/partner subpath where a domain-root sitemap would answer for a different site | Section-text candidates: 3 (testing up to 5) | Section-text 'Home' (https://www.fwckungfu.com) -> No Links | Section-text 'About Us' (https://www.fwckungfu.com/what-we-do) -> No Links | Section-text 'Contact Us' (https://www.fwckungfu.com/contact-us) -> No Links | No links found anywhere
+2026-11-06 18:14:13,947 - INFO -   [80/80] ⏩ Skipping 'UCT Essex' — no website.
+2026-11-06 18:14:13,950 - INFO - ⚙️ Cleaning up browser processes...
+2026-11-06 18:14:14,156 - INFO - 
+📊 [STEP 2 SUMMARY] 21.3 min total | 65 record(s) | 58 site(s) actually crawled | 6 worker generation(s) used | 5 restart(s) | 0 watchdog timeout(s)
+2026-11-06 18:14:14,156 - INFO -    Avg engine time/crawled site: 22.1s
+2026-11-06 18:14:14,162 - INFO - 
+Step 3: Batch Instagram call for 33 unique profiles...
+2026-11-06 18:14:15,897 - INFO - [SESSION] Started apify/instagram-scraper run jUfbJkmkiuLbrbm2d, persisted before waiting.
+2026-11-06 18:14:16,487 ♥ heartbeat seq=256 monotonic=111715.8
+2026-11-06 18:14:21,488 ♥ heartbeat seq=257 monotonic=111720.8
+2026-11-06 18:14:26,489 ♥ heartbeat seq=258 monotonic=111725.8
+2026-11-06 18:14:31,489 ♥ heartbeat seq=259 monotonic=111730.8
+2026-11-06 18:14:36,505 ♥ heartbeat seq=260 monotonic=111735.9
+2026-11-06 18:14:41,520 ♥ heartbeat seq=261 monotonic=111740.9
+2026-11-06 18:14:45,857 - INFO - [SESSION] Instagram batch row 1 complete -- dataset AiJ35NBwBcOCjNio3, 33 of 33 requested profile(s) returned.
+2026-11-06 18:14:45,883 - INFO -     🚫 [FILTERED] Dropping 'cufcfoundation' — NGO/NPO detected.
+2026-11-06 18:14:45,884 - INFO - 
+Step 4: Running filter thresholds and Meta Ads checks...
+2026-11-06 18:14:45,886 - INFO - [SESSION] Step 4 has 80 pending place(s).
+2026-11-06 18:14:45,891 - INFO -   -> [ADS] Checking: 'Amin Martial Arts'
+2026-11-06 18:14:46,502 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run P5DQqBUQdLgMSMbP5, persisted before waiting.
+2026-11-06 18:14:46,530 ♥ heartbeat seq=262 monotonic=111745.9
+2026-11-06 18:14:51,531 ♥ heartbeat seq=263 monotonic=111750.9
+2026-11-06 18:14:53,052 - INFO -     ↳ [PAGE PRIVATE] Amin Martial Arts
+2026-11-06 18:14:53,065 - INFO -   -> [ADS] Checking: 'University of Cambridge Sports Centre'
+2026-11-06 18:14:53,660 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run aBW5MERSYI3hNKfa2, persisted before waiting.
+2026-11-06 18:14:56,531 ♥ heartbeat seq=264 monotonic=111755.9
+2026-11-06 18:15:01,535 ♥ heartbeat seq=265 monotonic=111760.9
+2026-11-06 18:15:01,837 - INFO -     ↳ [ADS = No] University of Cambridge Sports Centre
+2026-11-06 18:15:01,928 - INFO -   -> [ADS] Checking: 'Bujinkan Cambridge Martial Arts Dojo'
+2026-11-06 18:15:02,474 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run Xu1ZoOQt1adENMpaB, persisted before waiting.
+2026-11-06 18:15:06,535 ♥ heartbeat seq=266 monotonic=111765.9
+2026-11-06 18:15:11,535 ♥ heartbeat seq=267 monotonic=111770.9
+2026-11-06 18:15:11,580 - INFO -     ↳ [ADS = No] Bujinkan Cambridge Martial Arts Dojo
+2026-11-06 18:15:11,625 - INFO -   -> [ADS] Checking: 'University of Cambridge Judo Club'
+2026-11-06 18:15:12,222 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run pAWJ7Dwc54241yZVY, persisted before waiting.
+2026-11-06 18:15:16,536 ♥ heartbeat seq=268 monotonic=111775.9
+2026-11-06 18:15:21,552 ♥ heartbeat seq=269 monotonic=111780.9
+2026-11-06 18:15:21,659 - INFO -     ↳ [ADS = No] University of Cambridge Judo Club
+2026-11-06 18:15:21,669 - INFO -   -> [ADS] Checking: 'Negaca Capoeira South Cambridge'
+2026-11-06 18:15:22,254 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run z3HyPa7WtimzSihbA, persisted before waiting.
+2026-11-06 18:15:26,563 ♥ heartbeat seq=270 monotonic=111785.9
+2026-11-06 18:15:31,563 ♥ heartbeat seq=271 monotonic=111790.9
+2026-11-06 18:15:34,898 - INFO -     ↳ [ADS = No] Negaca Capoeira South Cambridge
+2026-11-06 18:15:34,904 - INFO -   -> [ADS] Checking: 'Albion Boxing Club'
+2026-11-06 18:15:35,437 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run INz2UNyfkIPPjIahB, persisted before waiting.
+2026-11-06 18:15:36,567 ♥ heartbeat seq=272 monotonic=111795.9
+2026-11-06 18:15:41,582 ♥ heartbeat seq=273 monotonic=111800.9
+2026-11-06 18:15:46,138 - INFO -     ↳ [ADS = No] Albion Boxing Club
+2026-11-06 18:15:46,145 - INFO -   -> [ADS] Checking: 'PRAYA CHANG MUAY THAI BOXING CAMBRIDGE'
+2026-11-06 18:15:46,584 ♥ heartbeat seq=274 monotonic=111805.9
+2026-11-06 18:15:46,787 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run SqnccrfMkcvPa5TKd, persisted before waiting.
+2026-11-06 18:15:51,599 ♥ heartbeat seq=275 monotonic=111811.0
+2026-11-06 18:15:53,498 - INFO -     ↳ [ADS = No] PRAYA CHANG MUAY THAI BOXING CAMBRIDGE
+2026-11-06 18:15:53,505 - INFO -   -> [ADS] Checking: 'Cambridge University Taekwondo'
+2026-11-06 18:15:54,080 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run J14jKbVOnIvcSkL31, persisted before waiting.
+2026-11-06 18:15:56,599 ♥ heartbeat seq=276 monotonic=111816.0
+2026-11-06 18:16:01,599 ♥ heartbeat seq=277 monotonic=111821.0
+2026-11-06 18:16:05,017 - INFO -     ↳ [ADS = No] Cambridge University Taekwondo
+2026-11-06 18:16:05,022 - INFO -   -> [ADS] Checking: 'Gonville & Caius College Sports Ground'
+2026-11-06 18:16:05,660 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run HdjPttWZ0brmVTbY7, persisted before waiting.
+2026-11-06 18:16:06,600 ♥ heartbeat seq=278 monotonic=111826.0
+2026-11-06 18:16:11,615 ♥ heartbeat seq=279 monotonic=111831.0
+2026-11-06 18:16:14,457 - INFO -     ↳ [ADS = No] Gonville & Caius College Sports Ground
+2026-11-06 18:16:14,461 - INFO -   -> [ADS] Checking: 'Cambridge Martial Arts and Self-defence'
+2026-11-06 18:16:15,100 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run AJdgj5XyliVE6DZvZ, persisted before waiting.
+2026-11-06 18:16:16,627 ♥ heartbeat seq=280 monotonic=111836.0
+2026-11-06 18:16:21,631 ♥ heartbeat seq=281 monotonic=111841.0
+2026-11-06 18:16:25,043 - INFO -     ↳ [ADS = No] Cambridge Martial Arts and Self-defence
+2026-11-06 18:16:25,057 - INFO -   -> [ADS] Checking: 'Cambridge Tennis Academy'
+2026-11-06 18:16:25,660 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run m18ZPJqNtOc7tPdBo, persisted before waiting.
+2026-11-06 18:16:26,645 ♥ heartbeat seq=282 monotonic=111846.0
+2026-11-06 18:16:31,660 ♥ heartbeat seq=283 monotonic=111851.0
+2026-11-06 18:16:36,667 ♥ heartbeat seq=284 monotonic=111856.0
+2026-11-06 18:16:37,177 - INFO -     ↳ [ADS = No] Cambridge Tennis Academy
+2026-11-06 18:16:37,184 - INFO -   -> [ADS] Checking: 'Escapology BJJ'
+2026-11-06 18:16:37,733 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run SHfWFYi76BahdKArY, persisted before waiting.
+2026-11-06 18:16:41,673 ♥ heartbeat seq=285 monotonic=111861.0
+2026-11-06 18:16:46,676 ♥ heartbeat seq=286 monotonic=111866.0
+2026-11-06 18:16:48,537 - INFO -     ↳ [ADS = Yes] Escapology BJJ — Ad ID: 1089502337096781
+2026-11-06 18:16:48,545 - INFO -   -> [ADS] Checking: 'Queen Edith FC'
+2026-11-06 18:16:49,183 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run TLnwPlsqOLRzcxbY6, persisted before waiting.
+2026-11-06 18:16:51,686 ♥ heartbeat seq=287 monotonic=111871.0
+2026-11-06 18:16:56,693 ♥ heartbeat seq=288 monotonic=111876.0
+2026-11-06 18:17:01,694 ♥ heartbeat seq=289 monotonic=111881.1
+2026-11-06 18:17:04,376 - INFO -     ↳ [UNDEFINED] Queen Edith FC — empty dataset returned.
+2026-11-06 18:17:04,384 - INFO -   -> [ADS] Checking: 'Cambridge Nomads Hockey Club'
+2026-11-06 18:17:04,951 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run grtOelMGMpqqNZMVL, persisted before waiting.
+2026-11-06 18:17:06,696 ♥ heartbeat seq=290 monotonic=111886.1
+2026-11-06 18:17:11,710 ♥ heartbeat seq=291 monotonic=111891.1
+2026-11-06 18:17:12,375 - INFO -     ↳ [ADS = No] Cambridge Nomads Hockey Club
+2026-11-06 18:17:12,379 - INFO -   -> [ADS] Checking: 'Pa-Kua Archery and Edged Weapons'
+2026-11-06 18:17:13,019 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run YeIwg0JWACWthVPj9, persisted before waiting.
+2026-11-06 18:17:16,721 ♥ heartbeat seq=292 monotonic=111896.1
+2026-11-06 18:17:21,335 - INFO -     ↳ [ADS = No] Pa-Kua Archery and Edged Weapons
+2026-11-06 18:17:21,344 - INFO -   -> [ADS] Checking: 'Cambridge Lawn Tennis Club'
+2026-11-06 18:17:21,727 ♥ heartbeat seq=293 monotonic=111901.1
+2026-11-06 18:17:21,978 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run zCSW4COiyHJ4BLGgQ, persisted before waiting.
+2026-11-06 18:17:26,727 ♥ heartbeat seq=294 monotonic=111906.1
+2026-11-06 18:17:31,740 ♥ heartbeat seq=295 monotonic=111911.1
+2026-11-06 18:17:34,935 - INFO -     ↳ [ADS = No] Cambridge Lawn Tennis Club
+2026-11-06 18:17:34,947 - INFO -   -> [ADS] Checking: 'Cambridge University Karate Club'
+2026-11-06 18:17:34,948 - INFO -     ↳ [FB GROUP] Cambridge University Karate Club — skipping ads check, link is a Group not a Page.
+2026-11-06 18:17:34,956 - INFO -   -> [ADS] Checking: 'Cambridge University Real Tennis Club'
+2026-11-06 18:17:34,959 - INFO -   -> [ADS] Checking: 'Cambridge United Football Club'
+2026-11-06 18:17:35,587 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run uxJ2b3ffEAKM4gZzW, persisted before waiting.
+2026-11-06 18:17:36,755 ♥ heartbeat seq=296 monotonic=111916.1
+2026-11-06 18:17:41,760 ♥ heartbeat seq=297 monotonic=111921.1
+2026-11-06 18:17:44,554 - INFO -     ↳ [ADS = No] Cambridge United Football Club
+2026-11-06 18:17:44,563 - INFO -   -> [ADS] Checking: 'Cambridge Rowing Experience'
+2026-11-06 18:17:45,088 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run hugaVfylpI6gRo8yR, persisted before waiting.
+2026-11-06 18:17:46,774 ♥ heartbeat seq=298 monotonic=111926.1
+2026-11-06 18:17:51,775 ♥ heartbeat seq=299 monotonic=111931.1
+2026-11-06 18:17:55,254 - INFO -     ↳ [ADS = No] Cambridge Rowing Experience
+2026-11-06 18:17:55,262 - INFO -   -> [ADS] Checking: 'Cambridge University Indoor Cricket School'
+2026-11-06 18:17:56,057 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run FXW9d7MIPc6lsCoiG, persisted before waiting.
+2026-11-06 18:17:56,790 ♥ heartbeat seq=300 monotonic=111936.1
+2026-11-06 18:18:01,791 ♥ heartbeat seq=301 monotonic=111941.1
+2026-11-06 18:18:05,343 - INFO -     ↳ [ADS = No] Cambridge University Indoor Cricket School
+2026-11-06 18:18:05,350 - INFO -   -> [ADS] Checking: 'Kingsway Cambridge'
+2026-11-06 18:18:05,909 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run shiX4p6KqJbw28KYc, persisted before waiting.
+2026-11-06 18:18:06,791 ♥ heartbeat seq=302 monotonic=111946.1
+2026-11-06 18:18:11,791 ♥ heartbeat seq=303 monotonic=111951.1
+2026-11-06 18:18:16,373 - INFO -     ↳ [ADS = No] Kingsway Cambridge
+2026-11-06 18:18:16,390 - INFO -   -> [ADS] Checking: 'Cambridge Talent Academy'
+2026-11-06 18:18:16,815 ♥ heartbeat seq=304 monotonic=111956.2
+2026-11-06 18:18:17,017 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run gdBHd0i1Q1lMarrvV, persisted before waiting.
+2026-11-06 18:18:21,823 ♥ heartbeat seq=305 monotonic=111961.2
+2026-11-06 18:18:25,813 - INFO -     ↳ [ADS = No] Cambridge Talent Academy
+2026-11-06 18:18:25,834 - INFO -   -> [ADS] Checking: 'Pa-Kua Cambridge'
+2026-11-06 18:18:26,391 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run mv15qeNxScF5OVa0J, persisted before waiting.
+2026-11-06 18:18:26,838 ♥ heartbeat seq=306 monotonic=111966.2
+2026-11-06 18:18:31,838 ♥ heartbeat seq=307 monotonic=111971.2
+2026-11-06 18:18:36,854 ♥ heartbeat seq=308 monotonic=111976.2
+2026-11-06 18:18:41,865 ♥ heartbeat seq=309 monotonic=111981.2
+2026-11-06 18:18:46,871 ♥ heartbeat seq=310 monotonic=111986.2
+2026-11-06 18:18:51,872 ♥ heartbeat seq=311 monotonic=111991.2
+2026-11-06 18:18:56,888 ♥ heartbeat seq=312 monotonic=111996.2
+2026-11-06 18:19:01,903 ♥ heartbeat seq=313 monotonic=112001.3
+2026-11-06 18:19:06,918 ♥ heartbeat seq=314 monotonic=112006.3
+2026-11-06 18:19:11,920 ♥ heartbeat seq=315 monotonic=112011.3
+2026-11-06 18:19:16,921 ♥ heartbeat seq=316 monotonic=112016.3
+2026-11-06 18:19:21,936 ♥ heartbeat seq=317 monotonic=112021.3
+2026-11-06 18:19:26,946 ♥ heartbeat seq=318 monotonic=112026.3
+2026-11-06 18:19:31,947 ♥ heartbeat seq=319 monotonic=112031.3
+2026-11-06 18:19:36,957 ♥ heartbeat seq=320 monotonic=112036.3
+2026-11-06 18:19:41,969 ♥ heartbeat seq=321 monotonic=112041.3
+2026-11-06 18:19:46,969 ♥ heartbeat seq=322 monotonic=112046.3
+2026-11-06 18:19:51,986 ♥ heartbeat seq=323 monotonic=112051.3
+2026-11-06 18:19:56,997 ♥ heartbeat seq=324 monotonic=112056.4
+2026-11-06 18:20:02,000 ♥ heartbeat seq=325 monotonic=112061.4
+2026-11-06 18:20:07,001 ♥ heartbeat seq=326 monotonic=112066.4
+2026-11-06 18:20:08,849 - INFO -     ↳ [ADS = No] Pa-Kua Cambridge
+2026-11-06 18:20:08,858 - INFO -   -> [ADS] Checking: 'Tai chi in Cambridge'
+2026-11-06 18:20:09,493 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run SEydI2uNBpJ06Wfrb, persisted before waiting.
+2026-11-06 18:20:12,001 ♥ heartbeat seq=327 monotonic=112071.4
+2026-11-06 18:20:17,012 ♥ heartbeat seq=328 monotonic=112076.4
+2026-11-06 18:20:20,369 - INFO -     ↳ [ADS = No] Tai chi in Cambridge
+2026-11-06 18:20:20,376 - INFO -   -> [ADS] Checking: 'Leys Leisure Sports Complex'
+2026-11-06 18:20:20,932 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run U4qoEelDmKEm0XPGn, persisted before waiting.
+2026-11-06 18:20:22,013 ♥ heartbeat seq=329 monotonic=112081.4
+2026-11-06 18:20:27,016 ♥ heartbeat seq=330 monotonic=112086.4
+2026-11-06 18:20:32,025 ♥ heartbeat seq=331 monotonic=112091.4
+2026-11-06 18:20:33,501 - INFO -     ↳ [ADS = No] Leys Leisure Sports Complex
+2026-11-06 18:20:33,522 - INFO -   -> [ADS] Checking: 'Cambridge Futsal Club'
+2026-11-06 18:20:34,192 - INFO - [SESSION] Started curious_coder/facebook-ads-library-scraper run MzrmjqCq7M2Ko1ZH1, persisted before waiting.
+2026-11-06 18:20:37,025 ♥ heartbeat seq=332 monotonic=112096.4
+2026-11-06 18:20:42,030 ♥ heartbeat seq=333 monotonic=112101.4
+2026-11-06 18:20:43,745 - INFO -     ↳ [ADS = No] Cambridge Futsal Club
+2026-11-06 18:20:43,772 - INFO - ✅ Step 4 completed.
+2026-11-06 18:20:43,818 - INFO - [SESSION] Run complete -- archived sessions\active\session_20261106_173941.db -> sessions\archive\session_20261106_173941.db
