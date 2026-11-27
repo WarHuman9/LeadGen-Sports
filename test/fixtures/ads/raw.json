@@ -1,0 +1,6 @@
+{
+  "a1": [{"ad_archive_id": "123"}],
+  "a2": [{"errorCode": "ADS_NOT_FOUND"}],
+  "a3": [],
+  "a7": [{"errorCode": "WEIRD"}]
+}

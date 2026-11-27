@@ -1,0 +1,9 @@
+[
+  {"place_id": "a1", "Instagram Proceed": true, "Facebook URL": "https://facebook.com/one"},
+  {"place_id": "a2", "Instagram Proceed": true, "Facebook URL": "https://facebook.com/two"},
+  {"place_id": "a3", "Instagram Proceed": true, "Facebook URL": "https://facebook.com/three"},
+  {"place_id": "a4", "Instagram Proceed": false, "Passed Filter Check": "No (Below 420 Followers)", "Facebook URL": "https://facebook.com/four"},
+  {"place_id": "a5", "Instagram Proceed": true, "Facebook URL": "https://facebook.com/groups/five"},
+  {"place_id": "a6", "Instagram Proceed": true},
+  {"place_id": "a7", "Instagram Proceed": true, "Facebook URL": "https://facebook.com/seven"}
+]

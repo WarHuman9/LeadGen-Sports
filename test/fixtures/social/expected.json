@@ -1,0 +1,82 @@
+{
+  "p1": {
+    "kind": "definitive",
+    "proceed": true,
+    "fields": {
+      "Instagram Followers": 5000,
+      "Last Post Date": "2026-06-20",
+      "Passed Filter Check": "Yes (Only 2 Posts Found)",
+      "Instagram Proceed": true
+    }
+  },
+  "p2": {
+    "kind": "definitive",
+    "proceed": false,
+    "fields": {
+      "Instagram Followers": 100,
+      "Last Post Date": null,
+      "Passed Filter Check": "No (Below 420 Followers)",
+      "Instagram Proceed": false
+    }
+  },
+  "p3": {
+    "kind": "definitive",
+    "proceed": false,
+    "fields": {
+      "Instagram Followers": 120000,
+      "Last Post Date": null,
+      "Passed Filter Check": "No (Above 90K Followers)",
+      "Instagram Proceed": false
+    }
+  },
+  "p4": {
+    "kind": "definitive",
+    "proceed": false,
+    "fields": {
+      "Instagram Followers": null,
+      "Last Post Date": "Unknown",
+      "Passed Filter Check": "Other (Private)",
+      "Instagram Proceed": false
+    }
+  },
+  "p5": {
+    "kind": "ambiguous",
+    "proceed": false,
+    "fields": {
+      "Instagram Followers": null,
+      "Last Post Date": "Unknown",
+      "Passed Filter Check": "undefined (missing from batch response)",
+      "Instagram Proceed": false
+    }
+  },
+  "p6": {
+    "kind": "skipped",
+    "proceed": false,
+    "fields": {
+      "Instagram Followers": null,
+      "Last Post Date": "Unknown",
+      "Passed Filter Check": "No",
+      "Instagram Proceed": false
+    }
+  },
+  "p7": {
+    "kind": "definitive",
+    "proceed": false,
+    "fields": {
+      "Instagram Followers": null,
+      "Last Post Date": "Unknown",
+      "Passed Filter Check": "Other (NGO/Non-Profit)",
+      "Instagram Proceed": false
+    }
+  },
+  "p8": {
+    "kind": "definitive",
+    "proceed": false,
+    "fields": {
+      "Instagram Followers": 3000,
+      "Last Post Date": "2025-01-01",
+      "Passed Filter Check": "No (Only 1 Posts Found)",
+      "Instagram Proceed": false
+    }
+  }
+}

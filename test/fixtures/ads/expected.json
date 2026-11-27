@@ -1,0 +1,9 @@
+{
+  "a1": {"kind": "definitive", "proceed": true, "fields": {"Running Active Ads": "Yes"}},
+  "a2": {"kind": "definitive", "proceed": false, "fields": {"Running Active Ads": "No (Page Exists, No Active Ads)"}},
+  "a3": {"kind": "ambiguous", "proceed": false, "fields": {"Running Active Ads": "undefined"}},
+  "a4": {"kind": "skipped", "proceed": false, "fields": {"Running Active Ads": "Skipped (Low Follower Count)"}},
+  "a5": {"kind": "skipped", "proceed": false, "fields": {"Running Active Ads": "Skipped (Facebook Group, Not a Page)"}},
+  "a6": {"kind": "skipped", "proceed": false, "fields": {"Running Active Ads": "No Facebook URL Found"}},
+  "a7": {"kind": "ambiguous", "proceed": false, "fields": {"Running Active Ads": "undefined"}}
+}

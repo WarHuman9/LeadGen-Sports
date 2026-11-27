@@ -1,0 +1,392 @@
+{
+  "synthetic": {
+    "social": {
+      "follower_419": {
+        "instagram_followers": 419,
+        "last_post_date": null,
+        "passed_filter_check": "No (Below 420 Followers)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (Low Follower Count)"
+      },
+      "follower_420": {
+        "instagram_followers": 420,
+        "last_post_date": "2026-07-02",
+        "passed_filter_check": "Yes (Only 1 Posts Found)",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "follower_89999": {
+        "instagram_followers": 89999,
+        "last_post_date": "2026-07-02",
+        "passed_filter_check": "Yes (Only 1 Posts Found)",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "follower_90000": {
+        "instagram_followers": 90000,
+        "last_post_date": null,
+        "passed_filter_check": "No (Above 90K Followers)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (High Follower Count)"
+      },
+      "follower_90001": {
+        "instagram_followers": 90001,
+        "last_post_date": null,
+        "passed_filter_check": "No (Above 90K Followers)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (High Follower Count)"
+      },
+      "recency_209": {
+        "instagram_followers": 1000,
+        "last_post_date": "2026-01-04",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "recency_210": {
+        "instagram_followers": 1000,
+        "last_post_date": "2026-01-03",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "recency_211": {
+        "instagram_followers": 1000,
+        "last_post_date": "2026-01-02",
+        "passed_filter_check": "No",
+        "passed_shortlist": false,
+        "running_active_ads": null
+      },
+      "posts_5": {
+        "instagram_followers": 1000,
+        "last_post_date": "2026-07-02",
+        "passed_filter_check": "Yes (Only 5 Posts Found)",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "posts_0_empty_list": {
+        "instagram_followers": 1000,
+        "last_post_date": "No Posts Yet",
+        "passed_filter_check": "No Posts Yet",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Posts Yet)"
+      },
+      "timestamp_pre_2010_epoch": {
+        "instagram_followers": 1000,
+        "last_post_date": "Unknown",
+        "passed_filter_check": "No (Only 1 Posts Found)",
+        "passed_shortlist": false,
+        "running_active_ads": null
+      },
+      "timestamp_integer_date": {
+        "instagram_followers": 1000,
+        "last_post_date": "Unknown",
+        "passed_filter_check": "No (Only 1 Posts Found)",
+        "passed_shortlist": false,
+        "running_active_ads": null
+      },
+      "status_private": {
+        "instagram_followers": null,
+        "last_post_date": "Unknown",
+        "passed_filter_check": "Other (Private)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Usable IG Data)"
+      },
+      "status_restricted": {
+        "instagram_followers": null,
+        "last_post_date": "Unknown",
+        "passed_filter_check": "undefined (restricted)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Usable IG Data)"
+      },
+      "status_not_found": {
+        "instagram_followers": null,
+        "last_post_date": "Unknown",
+        "passed_filter_check": "Other (Not Found)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Usable IG Data)"
+      },
+      "status_ngo": {
+        "instagram_followers": null,
+        "last_post_date": "Unknown",
+        "passed_filter_check": "Other (NGO/Non-Profit)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Usable IG Data)"
+      }
+    },
+    "ads": {
+      "ads_none_dataset": {
+        "running_active_ads": "undefined",
+        "ad_id": "No dataset ID returned"
+      },
+      "ads_empty_dataset": {
+        "running_active_ads": "undefined",
+        "ad_id": "Empty dataset returned"
+      },
+      "ads_real_ad_hit": {
+        "running_active_ads": "Yes",
+        "ad_id": "99999"
+      },
+      "ads_error_item_then_ad": {
+        "running_active_ads": "Yes",
+        "ad_id": "88888"
+      },
+      "ads_not_found": {
+        "running_active_ads": "No (Page Exists, No Active Ads)",
+        "ad_id": ""
+      },
+      "ads_page_not_found": {
+        "running_active_ads": "Other (PAGE_NOT_FOUND)",
+        "ad_id": ""
+      },
+      "ads_page_private": {
+        "running_active_ads": "Other (PAGE_PRIVATE)",
+        "ad_id": ""
+      },
+      "ads_unrecognized_shape": {
+        "running_active_ads": "undefined",
+        "ad_id": "{\"foo\": 1, \"bar\": \"baz\"}"
+      },
+      "ads_weird_error": {
+        "running_active_ads": "undefined",
+        "ad_id": "{\"errorCode\": \"WEIRD_CODE\"}"
+      }
+    }
+  },
+  "golden": {
+    "social": {
+      "cchcuk": {
+        "instagram_followers": 2688,
+        "last_post_date": "2026-07-30",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "cambridgerowing": {
+        "instagram_followers": 2062,
+        "last_post_date": "2026-07-24",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "dltraining.pt": {
+        "instagram_followers": 353,
+        "last_post_date": null,
+        "passed_filter_check": "No (Below 420 Followers)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (Low Follower Count)"
+      },
+      "tenpin_uk": {
+        "instagram_followers": 21932,
+        "last_post_date": "2026-07-31",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "better_uk": {
+        "instagram_followers": 19973,
+        "last_post_date": "2026-07-31",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "tonbo.aikido": {
+        "instagram_followers": 374,
+        "last_post_date": null,
+        "passed_filter_check": "No (Below 420 Followers)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (Low Follower Count)"
+      },
+      "cambridgeltc": {
+        "instagram_followers": 761,
+        "last_post_date": "2026-07-31",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "muay_thai_boxing_cambridge": {
+        "instagram_followers": 1648,
+        "last_post_date": "2026-04-11",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "cambridge_jitsu": {
+        "instagram_followers": 1073,
+        "last_post_date": "No Posts Yet",
+        "passed_filter_check": "No Posts Yet",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Posts Yet)"
+      },
+      "learn_football_cambridge": {
+        "instagram_followers": 1904,
+        "last_post_date": "2021-08-08",
+        "passed_filter_check": "No",
+        "passed_shortlist": false,
+        "running_active_ads": null
+      },
+      "cambridge_judo": {
+        "instagram_followers": 827,
+        "last_post_date": "2026-06-01",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "themightybarlow": {
+        "instagram_followers": 4650,
+        "last_post_date": "2026-07-29",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "cufcfoundation": {
+        "instagram_followers": null,
+        "last_post_date": "Unknown",
+        "passed_filter_check": "Other (NGO/Non-Profit)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Usable IG Data)"
+      },
+      "cambridgetennis": {
+        "instagram_followers": 790,
+        "last_post_date": "2026-06-29",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "cambuddhist": {
+        "instagram_followers": 1877,
+        "last_post_date": "2026-07-21",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "pakua.international": {
+        "instagram_followers": 3823,
+        "last_post_date": "2026-07-28",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "aminmartialarts": {
+        "instagram_followers": 2088,
+        "last_post_date": "2026-06-25",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "arumchankoreataekwondo": {
+        "instagram_followers": 102,
+        "last_post_date": null,
+        "passed_filter_check": "No (Below 420 Followers)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (Low Follower Count)"
+      },
+      "leyscambridge": {
+        "instagram_followers": 4613,
+        "last_post_date": "2026-07-31",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "cultc": {
+        "instagram_followers": 2288,
+        "last_post_date": "2026-07-13",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "martialeyes": {
+        "instagram_followers": 100,
+        "last_post_date": null,
+        "passed_filter_check": "No (Below 420 Followers)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (Low Follower Count)"
+      },
+      "squared_circle_boxing_academy": {
+        "instagram_followers": 602,
+        "last_post_date": "No Posts Yet",
+        "passed_filter_check": "No Posts Yet",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Posts Yet)"
+      },
+      "bujinkancambridge": {
+        "instagram_followers": 594,
+        "last_post_date": "2026-07-30",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "cambridgeunitedfc": {
+        "instagram_followers": 61105,
+        "last_post_date": "2026-07-31",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "cambridge_nomads": {
+        "instagram_followers": 443,
+        "last_post_date": "2026-07-25",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "queenedithfc": {
+        "instagram_followers": 594,
+        "last_post_date": "2026-07-24",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "cambridge_university_taekwondo": {
+        "instagram_followers": 1021,
+        "last_post_date": "2026-06-30",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "physiofit_cambridge": {
+        "instagram_followers": 616,
+        "last_post_date": "2026-07-31",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "caiuscollege": {
+        "instagram_followers": 10711,
+        "last_post_date": "2026-07-30",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "kingswaygolfcentre": {
+        "instagram_followers": null,
+        "last_post_date": "Unknown",
+        "passed_filter_check": "Other (Not Found)",
+        "passed_shortlist": false,
+        "running_active_ads": "Skipped (No Usable IG Data)"
+      },
+      "gruponegacacapoeira_uk": {
+        "instagram_followers": 835,
+        "last_post_date": "2026-07-28",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "albion_boxing_academy": {
+        "instagram_followers": 2530,
+        "last_post_date": "2026-07-29",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      },
+      "camfutsalclub": {
+        "instagram_followers": 1483,
+        "last_post_date": "2026-05-13",
+        "passed_filter_check": "Yes",
+        "passed_shortlist": true,
+        "running_active_ads": null
+      }
+    },
+    "ads": {}
+  }
+}

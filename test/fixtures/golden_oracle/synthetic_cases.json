@@ -1,0 +1,405 @@
+{
+  "social": {
+    "follower_419": {
+      "input": {
+        "username": "f419",
+        "followersCount": 419,
+        "latestPosts": [
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/f419/"
+      },
+      "expected_label": "No (Below 420 Followers)",
+      "expected_proceed": false
+    },
+    "follower_420": {
+      "input": {
+        "username": "f420",
+        "followersCount": 420,
+        "latestPosts": [
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/f420/"
+      },
+      "expected_label": "Yes (Only 1 Posts Found)",
+      "expected_proceed": true
+    },
+    "follower_89999": {
+      "input": {
+        "username": "f89999",
+        "followersCount": 89999,
+        "latestPosts": [
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/f89999/"
+      },
+      "expected_label": "Yes (Only 1 Posts Found)",
+      "expected_proceed": true
+    },
+    "follower_90000": {
+      "input": {
+        "username": "f90000",
+        "followersCount": 90000,
+        "latestPosts": [
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/f90000/"
+      },
+      "expected_label": "Yes (Only 1 Posts Found)",
+      "expected_proceed": true
+    },
+    "follower_90001": {
+      "input": {
+        "username": "f90001",
+        "followersCount": 90001,
+        "latestPosts": [
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/f90001/"
+      },
+      "expected_label": "No (Above 90K Followers)",
+      "expected_proceed": false
+    },
+    "recency_209": {
+      "input": {
+        "username": "r209",
+        "followersCount": 1000,
+        "latestPosts": [
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-04T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/r209/"
+      },
+      "expected_label": "Yes",
+      "expected_proceed": true
+    },
+    "recency_210": {
+      "input": {
+        "username": "r210",
+        "followersCount": 1000,
+        "latestPosts": [
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-03T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/r210/"
+      },
+      "expected_label": "Yes",
+      "expected_proceed": true
+    },
+    "recency_211": {
+      "input": {
+        "username": "r211",
+        "followersCount": 1000,
+        "latestPosts": [
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-01-02T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/r211/"
+      },
+      "expected_label": "No (Last Post > 210 Days Ago)",
+      "expected_proceed": false
+    },
+    "posts_5": {
+      "input": {
+        "username": "p5",
+        "followersCount": 1000,
+        "latestPosts": [
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          },
+          {
+            "timestamp": "2026-07-02T14:48:29+00:00"
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/p5/"
+      },
+      "expected_label": "Yes (Only 5 Posts Found)",
+      "expected_proceed": true
+    },
+    "posts_0_empty_list": {
+      "input": {
+        "username": "p0",
+        "followersCount": 1000,
+        "latestPosts": [],
+        "inputUrl": "https://www.instagram.com/p0/"
+      },
+      "expected_label": "No Posts Yet",
+      "expected_proceed": false
+    },
+    "timestamp_pre_2010_epoch": {
+      "input": {
+        "username": "ts_epoch",
+        "followersCount": 1000,
+        "latestPosts": [
+          {
+            "timestamp": 31536000
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/ts_epoch/"
+      },
+      "expected_label": "No (No Posts Yet)",
+      "expected_proceed": false
+    },
+    "timestamp_integer_date": {
+      "input": {
+        "username": "ts_int",
+        "followersCount": 1000,
+        "latestPosts": [
+          {
+            "timestamp": 20240101
+          }
+        ],
+        "inputUrl": "https://www.instagram.com/ts_int/"
+      },
+      "expected_label": "No (No Posts Yet)",
+      "expected_proceed": false
+    },
+    "status_private": {
+      "input": {
+        "username": "priv",
+        "private": true,
+        "followersCount": 1000,
+        "inputUrl": "https://www.instagram.com/priv/"
+      },
+      "expected_label": "Other (Private)",
+      "expected_proceed": false
+    },
+    "status_restricted": {
+      "input": {
+        "username": "restr",
+        "error": "restricted",
+        "inputUrl": "https://www.instagram.com/restr/"
+      },
+      "expected_label": "Other (Restricted)",
+      "expected_proceed": false
+    },
+    "status_not_found": {
+      "input": {
+        "username": "nf",
+        "error": "not_found",
+        "inputUrl": "https://www.instagram.com/nf/"
+      },
+      "expected_label": "Other (Not Found)",
+      "expected_proceed": false
+    },
+    "status_ngo": {
+      "input": {
+        "username": "ngo",
+        "biography": "Official charity and non-profit sports",
+        "followersCount": 1000,
+        "inputUrl": "https://www.instagram.com/ngo/"
+      },
+      "expected_label": "Other (NGO/Non-Profit)",
+      "expected_proceed": false
+    }
+  },
+  "ads": {
+    "ads_none_dataset": {
+      "input": null,
+      "expected_running_ads": "undefined",
+      "expected_ad_id": "No dataset ID returned",
+      "expected_kind": "ambiguous"
+    },
+    "ads_empty_dataset": {
+      "input": [],
+      "expected_running_ads": "undefined",
+      "expected_ad_id": "Empty dataset returned",
+      "expected_kind": "ambiguous"
+    },
+    "ads_real_ad_hit": {
+      "input": [
+        {
+          "ad_archive_id": "99999"
+        }
+      ],
+      "expected_running_ads": "Yes",
+      "expected_ad_id": "99999",
+      "expected_kind": "definitive"
+    },
+    "ads_error_item_then_ad": {
+      "input": [
+        {
+          "errorCode": "ADS_NOT_FOUND"
+        },
+        {
+          "adArchiveID": "88888"
+        }
+      ],
+      "expected_running_ads": "Yes",
+      "expected_ad_id": "88888",
+      "expected_kind": "definitive"
+    },
+    "ads_not_found": {
+      "input": [
+        {
+          "errorCode": "ADS_NOT_FOUND"
+        }
+      ],
+      "expected_running_ads": "No (Page Exists, No Active Ads)",
+      "expected_ad_id": "",
+      "expected_kind": "definitive"
+    },
+    "ads_page_not_found": {
+      "input": [
+        {
+          "errorCode": "PAGE_NOT_FOUND"
+        }
+      ],
+      "expected_running_ads": "Other (PAGE_NOT_FOUND)",
+      "expected_ad_id": "",
+      "expected_kind": "definitive"
+    },
+    "ads_page_private": {
+      "input": [
+        {
+          "errorCode": "PAGE_PRIVATE"
+        }
+      ],
+      "expected_running_ads": "Other (PAGE_PRIVATE)",
+      "expected_ad_id": "",
+      "expected_kind": "definitive"
+    },
+    "ads_unrecognized_shape": {
+      "input": [
+        {
+          "foo": 1,
+          "bar": "baz"
+        }
+      ],
+      "expected_running_ads": "undefined",
+      "expected_ad_id": "{\"foo\": 1, \"bar\": \"baz\"}",
+      "expected_kind": "ambiguous"
+    },
+    "ads_weird_error": {
+      "input": [
+        {
+          "errorCode": "WEIRD_CODE"
+        }
+      ],
+      "expected_running_ads": "undefined",
+      "expected_ad_id": "{\"errorCode\": \"WEIRD_CODE\"}",
+      "expected_kind": "ambiguous"
+    }
+  }
+}

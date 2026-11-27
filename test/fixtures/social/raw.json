@@ -1,0 +1,8 @@
+[
+  {"inputUrl": "https://www.instagram.com/acadone/", "username": "acadone", "followersCount": 5000, "latestPosts": [{"timestamp": "2026-06-20T10:00:00Z"}, {"timestamp": "2026-05-01T10:00:00Z"}]},
+  {"inputUrl": "https://www.instagram.com/tinyclub/", "username": "tinyclub", "followersCount": 100, "latestPosts": []},
+  {"inputUrl": "https://www.instagram.com/bigbrand/", "username": "bigbrand", "followersCount": 120000, "latestPosts": []},
+  {"inputUrl": "https://www.instagram.com/privateco/", "username": "privateco", "private": true},
+  {"inputUrl": "https://www.instagram.com/charityfc/", "username": "charityfc", "followersCount": 3000, "biography": "Registered charity for kids", "latestPosts": [{"timestamp": "2026-06-01T00:00:00Z"}]},
+  {"inputUrl": "https://www.instagram.com/stale/", "username": "stale", "followersCount": 3000, "latestPosts": [{"timestamp": "2025-01-01T00:00:00Z"}]}
+]
