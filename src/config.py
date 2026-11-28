@@ -14,7 +14,7 @@ actually lived in:
   1. Configuration was split across THREE places with THREE unrelated
      syntaxes: `.env` (flat key=value strings) for search/location/category
      fields, a separate `.json` file for the target polygon (GeoJSON's own
-     nesting and coordinate-order rules), and main_apify.py itself
+     nesting and coordinate-order rules), and apify_scrapper_v1.py itself
      for every Instagram/Ads actor field. Changing "what this run does"
      routinely meant touching two or three files with no shared editing
      model.
@@ -41,7 +41,7 @@ actually lived in:
      Google Maps actor's timeout parameter). Before this file existed, a
      schema change to anything NOT in `.env`/JSON -- i.e. any Instagram or
      Ads actor field, or any of the Maps actor's static cost-control flags
-     -- required editing main_apify.py directly: the same file that
+     -- required editing apify_scrapper_v1.py directly: the same file that
      also holds all the retry/watchdog/tiering/classification logic. A
      third party renaming one field shouldn't force a diff against that
      file at all.
@@ -67,7 +67,7 @@ warning? If yes, it belongs in this file, regardless of how rarely you'd
 actually touch it. If it's this pipeline's OWN vocabulary instead --
 something that only ever grows over time and is never at risk of being
 renamed out from under you by someone else (a junk-domain keyword list, an
-NGO-detection keyword list) -- it stays in main_apify.py next to the
+NGO-detection keyword list) -- it stays in apify_scrapper_v1.py next to the
 logic that uses it. That's why AD_ID_FIELDS lives here (it's a list of
 field names from the ADS actor's OWN response shape -- the same
 upstream-could-rename-this risk as an input field, just on the response
@@ -88,7 +88,7 @@ client, the CSV writer, or any other pipeline behavior. That's the
 distinction that matters: config self-consistency checks are still "just
 data" in spirit, even though they're technically functions. Anything that
 touches the REST of the pipeline's behavior belongs in
-main_apify.py, which is meant to shrink to pure orchestration --
+apify_scrapper_v1.py, which is meant to shrink to pure orchestration --
 read these dicts, call the actors, run the classification/tiering logic,
 write the CSV, nothing else.
 
@@ -102,7 +102,7 @@ WHAT STAYS OUTSIDE THIS FILE, AND WHY
     This file has no secrets in it, so unlike `.env` it's meant to be
     committed to git as-is, in full -- no `config.example.py` needed.
 
-  - main_apify.py keeps `SKIP_WEBSITE_KEYWORDS` and
+  - apify_scrapper_v1.py keeps `SKIP_WEBSITE_KEYWORDS` and
     `IG_BLOCK_KEYWORDS` (this pipeline's own filtering vocabulary -- see
     the line-drawing rule above), and `OUTPUT_EXT` (changing the output
     file's extension isn't a config change, it's a code change -- the CSV
@@ -130,7 +130,7 @@ already is a list, with no delimiter or escaping scheme standing between
 the value you type and the value the actor receives.
 
 =============================================================================
-HOW main_apify.py IS EXPECTED TO CONSUME THIS FILE
+HOW apify_scrapper_v1.py IS EXPECTED TO CONSUME THIS FILE
 =============================================================================
   - `import config` near its other imports. Importing this module IS the
     validation step -- if LOCATION_QUERY/CUSTOM_GEOLOCATION conflict, or
@@ -160,7 +160,7 @@ HOW main_apify.py IS EXPECTED TO CONSUME THIS FILE
     itself -- exactly one of `locationQuery`/`customGeolocation` must be
     chosen, and `categoryFilterWords` is meant to be OMITTED entirely
     (not sent as an empty list) when unset. That decision-making stays in
-    main_apify.py's Step 1, same as before this redesign -- this
+    apify_scrapper_v1.py's Step 1, same as before this redesign -- this
     file only guarantees the two location fields aren't BOTH set or BOTH
     unset when you're done editing it.
 
@@ -213,6 +213,12 @@ class ConfigError(Exception):
     instead. Uncaught, this still surfaces as a normal traceback ending
     in a readable `config.ConfigError: <message>` line -- no behavior
     is lost for the plain "just run the script" case."""
+
+
+class StageBlock(TypedDict, total=False):
+    run_input: dict[str, Any]        # Apify actor input (Apify stages only)
+    run_timeout_minutes: float       # runaway-spend guard; REQUIRED for Apify stages (checked at startup)
+    extras: dict[str, Any]           # stage-specific tunables / response-shape values
 
 # =====================================================================
 # GOOGLE MAPS (compass/crawler-google-places)
@@ -292,7 +298,7 @@ CUSTOM_GEOLOCATION: Optional[dict[str, Any]] = None
 # categoryFilterWords entries are CASE-SENSITIVE against Google's own
 # category taxonomy (confirmed via implementation_plan_2.md's Item 13
 # research) -- double-check case when adding new entries here. Empty list
-# is valid; main_apify.py omits the categoryFilterWords key
+# is valid; apify_scrapper_v1.py omits the categoryFilterWords key
 # entirely rather than sending an empty list when this is empty.
 '''
 CATEGORY_FILTER_WORDS: list[str] = [
@@ -314,7 +320,7 @@ CATEGORY_FILTER_WORDS: list[str] = [
 '''
 # Everything else Compass's input schema accepts -- static cost-control
 # flags included, per this file's "everything, all actors" scope decision.
-# main_apify.py starts from a COPY of this dict, then conditionally
+# apify_scrapper_v1.py starts from a COPY of this dict, then conditionally
 # adds locationQuery/customGeolocation and categoryFilterWords (see the
 # module docstring above for why those three stay separate from this
 # dict rather than being pre-merged in here).
@@ -338,13 +344,39 @@ MAPS_RUN_INPUT: dict[str, Any] = {
     },
 }
 
+MAPS_RUN_TIMEOUT_MINUTES: int = 20
+
+MAPS: StageBlock = {
+    "run_input": MAPS_RUN_INPUT,
+    "run_timeout_minutes": MAPS_RUN_TIMEOUT_MINUTES,
+    "extras": {
+        "search_keywords": SEARCH_KEYWORDS,
+        "location_query": LOCATION_QUERY,
+        "custom_geolocation": CUSTOM_GEOLOCATION,
+        "category_filter_words": CATEGORY_FILTER_WORDS,
+        "polygon_labels": TARGET_MULTIPOLYGON_LABELS if CUSTOM_GEOLOCATION is TARGET_MULTIPOLYGON else None,
+    },
+}
+
 
 # =====================================================================
-# INSTAGRAM (apify/instagram-scraper)
+# === STAGE: links  (local Playwright executor -- no Apify) ===========
+# =====================================================================
+SESSION_BATCH_LIMIT: int = 10
+
+LINKS: StageBlock = {
+    "extras": {
+        "session_batch_limit": SESSION_BATCH_LIMIT,
+    },
+}
+
+
+# =====================================================================
+# === STAGE: social  (Instagram actor) ================================
 # =====================================================================
 # "directUrls" is intentionally NOT included here -- it's discovered data
 # (the Instagram URLs Playwright found this run), not configuration. See
-# the module docstring's "HOW main_apify.py IS EXPECTED TO CONSUME
+# the module docstring's "HOW apify_scrapper_v1.py IS EXPECTED TO CONSUME
 # THIS FILE" section for the exact merge pattern.
 INSTAGRAM_RUN_INPUT: dict[str, Any] = {
     "resultsType":  "details",
@@ -356,7 +388,7 @@ INSTAGRAM_RUN_INPUT: dict[str, Any] = {
     # to 12 of per profile regardless of this field). A fixed value of 1
     # here previously caused only 1 profile out of an entire batch to ever
     # come back, with every other profile silently vanishing into Item
-    # 8b's "missing from batch response" catch-all. main_apify.py
+    # 8b's "missing from batch response" catch-all. apify_scrapper_v1.py
     # overrides this at call time to len(instagram_urls_batch), since the
     # correct value is derived from discovered data (how many URLs this
     # run actually found), not a fixed config constant. Left at 1 here
@@ -366,9 +398,16 @@ INSTAGRAM_RUN_INPUT: dict[str, Any] = {
     "resultsLimit": 1,
 }
 
+INSTAGRAM_RUN_TIMEOUT_MINUTES: int = 20
+
+SOCIAL: StageBlock = {
+    "run_input": INSTAGRAM_RUN_INPUT,
+    "run_timeout_minutes": INSTAGRAM_RUN_TIMEOUT_MINUTES,
+}
+
 
 # =====================================================================
-# FACEBOOK ADS LIBRARY (curious_coder/facebook-ads-library-scraper)
+# === STAGE: ads  (Facebook Ads Library actor) ========================
 # =====================================================================
 # "urls" is intentionally NOT included here -- it's the specific
 # business's Facebook URL, discovered per-record, not configuration. Same
@@ -379,14 +418,7 @@ ADS_RUN_INPUT: dict[str, Any] = {
     "scrapePageAds.countryCode":  "US",
 }
 
-
-# =====================================================================
-# NON-run_input CONSTANTS
-#   Third-party-shaped values that live here even though they aren't
-#   literally inside a run_input dict -- see the module docstring's line-
-#   drawing rule. SKIP_WEBSITE_KEYWORDS / IG_BLOCK_KEYWORDS / OUTPUT_EXT
-#   are deliberately NOT here -- see "WHAT STAYS OUTSIDE THIS FILE" above.
-# =====================================================================
+ADS_RUN_TIMEOUT_MINUTES: int = 5
 
 # Confirmed real ad-ID field names from live curious_coder datasets
 # (2026-06-30) -- this is the Ads actor's OWN response shape, the same
@@ -394,12 +426,25 @@ ADS_RUN_INPUT: dict[str, Any] = {
 # side.
 AD_ID_FIELDS: list[str] = ["ad_archive_id", "adArchiveID", "adId", "id"]
 
-# Recycle the Playwright browser every N sites processed. A per-machine/
-# per-run tunable, not third-party-shaped, but the same "small number
-# you'll plausibly want to change without touching pipeline code"
-# category the rest of this file exists to serve.
-SESSION_BATCH_LIMIT: int = 10
+ADS: StageBlock = {
+    "run_input": ADS_RUN_INPUT,
+    "run_timeout_minutes": ADS_RUN_TIMEOUT_MINUTES,
+    "extras": {
+        "ad_id_fields": AD_ID_FIELDS,
+    },
+}
 
+STAGE_CONFIGS: dict[str, StageBlock] = {
+    "maps": MAPS,
+    "links": LINKS,
+    "social": SOCIAL,
+    "ads": ADS,
+}
+
+
+# =====================================================================
+# === PIPELINE-WIDE ===================================================
+# =====================================================================
 class HealthMonitorKwargs(TypedDict):
     ram_enabled: bool
     ram_threshold_percent: float
@@ -425,30 +470,36 @@ HEALTH_MONITOR_KWARGS: HealthMonitorKwargs = {
     "cpu_min_fraction_above": 0.7,
 }
 
-# Apify server-side run timeout per actor -- passed as `run_timeout` to
-# _start_and_track() in pipeline_session.py.  After this duration, Apify
-# forcibly stops the run (status TIMED-OUT).  Protects against runaway
-# spend; the client's own wait_for_finish() naturally returns once the
-# server-side timeout fires, so no separate client-side ceiling is needed.
-# Values are in minutes for readability; converted to timedelta at the
-# call site.
-MAPS_RUN_TIMEOUT_MINUTES: int = 20
-INSTAGRAM_RUN_TIMEOUT_MINUTES: int = 20
-ADS_RUN_TIMEOUT_MINUTES: int = 5
-
 # Output CSV filename base -- auto-increments if the file already exists
 # (filtered_sports_academies.csv -> filtered_sports_academies(1).csv,
-# etc.). OUTPUT_EXT stays in main_apify.py -- see module docstring.
+# etc.). OUTPUT_EXT stays in apify_scrapper_v1.py -- see module docstring.
 OUTPUT_BASE_NAME: str = "london_sports_academies"
 
 
 # =====================================================================
-# SELF-VALIDATION -- runs automatically at import time (see module
-# docstring's "HOW main_apify.py IS EXPECTED TO CONSUME THIS
-# FILE"). Config self-consistency checks only -- neither function below
-# touches Playwright, the Apify client, or any pipeline behavior; they
-# only check this file's own values against each other.
+# VALIDATION (structure only; semantics are the stage's job)
 # =====================================================================
+def validate_stage_block(key: str, block: Any) -> None:
+    if not isinstance(block, dict):
+        raise ConfigError(f"config.py: block {key!r} must be a dict, got {type(block).__name__}.")
+    unknown = set(block) - {"run_input", "run_timeout_minutes", "extras"}
+    if unknown:
+        raise ConfigError(f"config.py: block {key!r} has unknown keys {sorted(unknown)}.")
+    if "run_input" in block and not isinstance(block["run_input"], dict):
+        raise ConfigError(f"config.py: {key}.run_input must be a dict.")
+    if "extras" in block and not isinstance(block["extras"], dict):
+        raise ConfigError(f"config.py: {key}.extras must be a dict.")
+    if "run_timeout_minutes" in block:
+        v = block["run_timeout_minutes"]
+        if isinstance(v, bool) or not isinstance(v, (int, float)) or v <= 0:
+            raise ConfigError(f"config.py: {key}.run_timeout_minutes must be a positive number, got {v!r}.")
+
+
+def validate_all(blocks: dict[str, Any]) -> None:
+    for key, block in blocks.items():
+        validate_stage_block(key, block)
+
+
 def _validate_run_timeouts(timeouts: dict[str, Any]) -> None:
     """FX-11.2: Validate actor run timeouts to fail fast on invalid values."""
     for name, val in timeouts.items():
@@ -620,13 +671,9 @@ def _validate_target_multipolygon_labels(
 
 
 # Runs unconditionally at import time -- `import config` succeeding IS the
-# validation passing. No separate step for main_apify.py to
+# validation passing. No separate step for apify_scrapper_v1.py to
 # remember to call, no message-passing protocol between the two files.
-#
-# TARGET_MULTIPOLYGON is validated unconditionally, regardless of which
-# location mode is currently active, so a coordinate mistake surfaces the
-# moment this file is saved/imported -- not only once CUSTOM_GEOLOCATION
-# is actually switched over to use it.
+validate_all(STAGE_CONFIGS)
 _validate_custom_geolocation(TARGET_MULTIPOLYGON, label="TARGET_MULTIPOLYGON")
 _validate_target_multipolygon_labels(TARGET_MULTIPOLYGON, TARGET_MULTIPOLYGON_LABELS)
 
@@ -653,6 +700,11 @@ if CUSTOM_GEOLOCATION is not None:
 # =====================================================================
 if __name__ == "__main__":
     print("✅ config.py loaded and validated successfully.\n")
+    print("Stage Blocks (STAGE_CONFIGS):")
+    for stage_key, block in STAGE_CONFIGS.items():
+        keys = sorted(block.keys())
+        print(f"  [{stage_key}]: {keys}")
+    print()
     print(f"Search keywords       : {SEARCH_KEYWORDS}")
     if LOCATION_QUERY:
         print(f"Location mode         : locationQuery = {LOCATION_QUERY!r}")
