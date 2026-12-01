@@ -2,7 +2,7 @@
 playwright_engine.py
 
 Playwright execution engine -- everything about actually driving a browser
-against a business website lives here, separate from main_apify.py's
+against a business website lives here, separate from apify_scrapper_v1.py's
 own pipeline shape (Maps discovery -> [this] -> Instagram batch -> Ads
 check -> CSV export). Nothing in this file knows what a "sports academy
 lead" is; it only knows how to find Instagram/Facebook links on a website.
@@ -21,7 +21,7 @@ CONTAINS
   thread, so we force-kill the leaked process tree via psutil and replace
   the worker entirely.
 - resolve_social_links(worker, website) -- the single entry point
-  main_apify.py calls; runs the full fallback chain and returns a
+  apify_scrapper_v1.py calls; runs the full fallback chain and returns a
   plain dict ready to merge into a record.
 
 FALLBACK ORDER (confirmed 2026-07-11 -- guessed-path fully retired, not
@@ -152,7 +152,7 @@ logger = logging.getLogger(__name__)
 
 
 # =====================================================================
-# CONSTANTS -- identical to main_apify.py where they overlap, so
+# CONSTANTS -- identical to apify_scrapper_v1.py where they overlap, so
 # behavior doesn't silently drift between the two files. If you change
 # FB_SKIP_PATHS / IG_SKIP_PATHS / USER_AGENT_PROFILES here, mirror it there
 # until the main script is fully switched over to importing from this file.
@@ -196,7 +196,7 @@ def _should_skip_social_href(href: str, path_prefixes: list[str], substrings: li
 IG_SKIP_USERNAMES = ["accounts", "explore", "developer", "about", "legal", "wix", "squarespace", "blog", "linktree", "stories", "reel", "reels", "tv", "help", "press", "privacy", "terms"]
 
 # Pre-filtering rules — junk/institutional domains skipped before the
-# browser ever opens.  Moved here from main_apify.py so the main
+# browser ever opens.  Moved here from apify_scrapper_v1.py so the main
 # script stays a pure integration layer (implementation_plan_5 alignment).
 # Dot-prefixed entries are TLD-anchored; non-dot entries are substring
 # checks against the domain only (not the full URL).
@@ -350,7 +350,7 @@ VISIT_PROFILES: dict[str, dict[str, float]] = {
 
 
 # =====================================================================
-# Browser session helpers -- unchanged from main_apify.py
+# Browser session helpers -- unchanged from apify_scrapper_v1.py
 # =====================================================================
 def structural_resource_router(route: Any) -> Any:
     """Abort heavy/tracking requests; continue everything else."""
@@ -471,7 +471,7 @@ def force_kill_new_children(baseline_pids: set[int]) -> None:
 
 
 # =====================================================================
-# Jitter scroll -- same pattern as main_apify.py, with round/time
+# Jitter scroll -- same pattern as apify_scrapper_v1.py, with round/time
 # logging added so the actual cost against the watchdog budget is visible.
 #
 # SCROLL_WALL_CLOCK_BUDGET_SECONDS is a hard ceiling across the *entire*
@@ -1344,7 +1344,7 @@ def _run_fallback_candidates(
 
 
 # =====================================================================
-# resolve_social_links -- the single entry point main_apify.py
+# resolve_social_links -- the single entry point apify_scrapper_v1.py
 # calls. Runs the full fallback chain (see module docstring for order)
 # and returns a plain dict ready to merge into a record.
 # =====================================================================
